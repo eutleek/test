@@ -16,20 +16,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
 <script>
+/* 存储容错：部分手机浏览器或内置 WebView 会禁用/限制 localStorage。
+   任何一次读写抛错都不应中断后面的页面初始化与渲染。 */
+window.safeStorage = {
+  get: function (key) { try { return window.localStorage.getItem(key); } catch (e) { return null; } },
+  set: function (key, value) { try { window.localStorage.setItem(key, value); return true; } catch (e) { return false; } },
+  remove: function (key) { try { window.localStorage.removeItem(key); return true; } catch (e) { return false; } }
+};
+</script>
+<script>
 (function initColors() {
   const layoutDefaultVersion = 'v158-minimal-default';
-  if (localStorage.getItem('layoutDefaultVersion') !== layoutDefaultVersion) {
-    localStorage.setItem('layout', 'minimal');
-    localStorage.setItem('layoutDefaultVersion', layoutDefaultVersion);
+  if (safeStorage.get('layoutDefaultVersion') !== layoutDefaultVersion) {
+    safeStorage.set('layout', 'minimal');
+    safeStorage.set('layoutDefaultVersion', layoutDefaultVersion);
   }
 
-  const savedLayout = localStorage.getItem('layout') || 'minimal';
+  const savedLayout = safeStorage.get('layout') || 'minimal';
   const backgroundStorageKey = 'kisstr_background_picker_selection_v1';
   let savedBackgroundOption = null;
   let isSavedImageBackground = false;
   let shouldUseImageBackground = false;
 try {
-    const savedBackground = localStorage.getItem(backgroundStorageKey);
+    const savedBackground = safeStorage.get(backgroundStorageKey);
     savedBackgroundOption = savedBackground ? JSON.parse(savedBackground) : null;
     isSavedImageBackground = !!(savedBackgroundOption && savedBackgroundOption.type === 'image' && savedBackgroundOption.url);
     shouldUseImageBackground = isSavedImageBackground || !savedBackgroundOption || savedBackgroundOption.type === 'theme';
@@ -5397,7 +5406,7 @@ try {
 <body class="layout-minimal layout-clear">
 <script>
   (function() {
-    var saved = localStorage.getItem('layout') || 'minimal';
+    var saved = safeStorage.get('layout') || 'minimal';
     if (saved === 'clear') {
       document.body.classList.add('layout-minimal', 'layout-clear');
     } else {
@@ -5405,7 +5414,7 @@ try {
     }
 
     try {
-      var savedBackground = localStorage.getItem('kisstr_background_picker_selection_v1');
+      var savedBackground = safeStorage.get('kisstr_background_picker_selection_v1');
       var option = savedBackground ? JSON.parse(savedBackground) : null;
       if (!option || (option && option.type === 'image' && option.url)) {
         var bgImageValue = '';
@@ -6356,7 +6365,7 @@ const layoutBtn = layoutToggle.querySelector('.layout-btn');
 
 function setLayout(layout) {
   if (layout === 'grid') layout = 'clear';
-  localStorage.setItem('layout', layout);
+  safeStorage.set('layout', layout);
   document.body.classList.remove('layout-minimal', 'layout-clear');
   if (layout === 'clear') {
     document.body.classList.add('layout-minimal', 'layout-clear');
@@ -6368,7 +6377,7 @@ function setLayout(layout) {
   let isImageBackground = false;
   let savedBackgroundOption = null;
   try {
-    const savedBackground = localStorage.getItem('kisstr_background_picker_selection_v1');
+    const savedBackground = safeStorage.get('kisstr_background_picker_selection_v1');
     savedBackgroundOption = savedBackground ? JSON.parse(savedBackground) : null;
     isImageBackground = !savedBackgroundOption || !!(savedBackgroundOption && savedBackgroundOption.type === 'image' && savedBackgroundOption.url);
   } catch (err) {
@@ -6460,11 +6469,11 @@ function setLayout(layout) {
 }
 
 const layoutDefaultVersion = 'v158-minimal-default';
-if (localStorage.getItem('layoutDefaultVersion') !== layoutDefaultVersion) {
-  localStorage.setItem('layout', 'minimal');
-  localStorage.setItem('layoutDefaultVersion', layoutDefaultVersion);
+if (safeStorage.get('layoutDefaultVersion') !== layoutDefaultVersion) {
+  safeStorage.set('layout', 'minimal');
+  safeStorage.set('layoutDefaultVersion', layoutDefaultVersion);
 }
-const savedLayout = localStorage.getItem('layout') || 'minimal';
+const savedLayout = safeStorage.get('layout') || 'minimal';
 setLayout(savedLayout);
 
 layoutBtn.addEventListener('click', (e) => {
@@ -7781,7 +7790,7 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
 
   function saveSelection(option) {
     option = normalizeBackgroundOption(option);
-    localStorage.setItem(storageKey, JSON.stringify(option));
+    safeStorage.set(storageKey, JSON.stringify(option));
   }
 
   function setImageBackground(option, shouldSave = true, preload = true) {
@@ -8001,7 +8010,7 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
   }
 
   function restoreSelection() {
-    const saved = localStorage.getItem(storageKey);
+    const saved = safeStorage.get(storageKey);
     if (saved) {
       try {
         const option = JSON.parse(saved);
@@ -8013,9 +8022,9 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
           return;
         }
         /* 旧引用不存在，清除并使用随机默认 */
-        localStorage.removeItem(storageKey);
+        safeStorage.remove(storageKey);
       } catch (err) {
-        localStorage.removeItem(storageKey);
+        safeStorage.remove(storageKey);
       }
     }
     /* 没有用户选择时，默认固定「朱」；用户手动选择后仍按保存值恢复 */
