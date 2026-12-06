@@ -652,7 +652,7 @@ try {
   .tab-btn:hover {
     border-color: var(--accent);
     color: var(--accent);
-    transform: translateY(-1px);
+    transform: none;
   }
 
   .tab-btn.active {
@@ -4663,7 +4663,16 @@ try {
       justify-content: center;
       gap: 6px;
       padding: 0 12px 4px;
-      margin-bottom: 18px;
+      margin-bottom: 10px;
+    }
+
+    /* 搜索图标独占第二行后，收紧分类栏到卡片的空隙 */
+    body.layout-minimal main {
+      padding-top: 12px !important;
+    }
+
+    body.layout-minimal main > .category-section:first-of-type > .category-header + .subcategory {
+      margin-top: 20px;
     }
 
     body.layout-minimal .category-tabs .tabs-toggle {
@@ -4773,6 +4782,24 @@ try {
 
   /* 宽屏桌面：搜索框固定在按钮同一行，展开时不落到标签列表底部 */
   @media (min-width: 769px) {
+    /* 整条纵向流按用户要求整体下移 */
+    .logo {
+      top: 149px;
+    }
+
+    /* 标题到播放器加大到 90px，分类栏到卡片收紧到 40px */
+    body.layout-minimal .category-tabs {
+      margin-bottom: 12px;
+    }
+
+    body.layout-minimal main {
+      padding-top: 12px !important;
+    }
+
+    body.layout-minimal main > .category-section:first-of-type > .category-header + .subcategory {
+      margin-top: 42px;
+    }
+
     body.layout-minimal .category-tabs .search-wrapper,
     body.layout-minimal .category-tabs .search-wrapper.search-expanded {
       order: 1 !important;
@@ -5291,6 +5318,19 @@ try {
     background: rgba(0, 0, 0, .48) !important;
   }
   @media (max-width: 768px) {
+    /* 标题到播放器加大到 90px，分类栏到卡片收紧 */
+    .logo {
+      top: 127px;
+    }
+    .category-tabs {
+      margin-bottom: 8px;
+    }
+    body.layout-minimal main {
+      padding-top: 6px !important;
+    }
+    body.layout-minimal main > .category-section:first-of-type > .category-header + .subcategory {
+      margin-top: 32px;
+    }
     .music-bar-bottom-container {
       width: 100vw !important;
       height: 54px !important;
@@ -7554,7 +7594,12 @@ musicFxClose.addEventListener('click', (e) => {
     mbClosed = false;
     musicFxClose.innerHTML = mbCloseIcon;
     musicFxClose.title = '关闭律动栏';
-    mbStart();
+    if (isPlaying) {
+      mbStart();
+    } else {
+      // 未播放时开启只恢复静态轮廓，不能进入模拟律动
+      mbStop();
+    }
   }
   e.currentTarget.blur();
 });
@@ -8396,8 +8441,11 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
       shell.style.top = '0px';
       var natural = shell.getBoundingClientRect().top + window.scrollY;
       var logoEl = document.querySelector('.logo');
+      // 桌面端标题到播放器留更大一点，手机端维持 43px
+      var gapBelowLogo = window.matchMedia('(max-width: 768px)').matches ? 85 : 85;
+      // logo 是 position: fixed，处在视口坐标系；不能叠加 scrollY，否则滚动中重算会把播放器推到底部
       var target = logoEl
-        ? logoEl.getBoundingClientRect().bottom + window.scrollY + 43
+        ? logoEl.getBoundingClientRect().bottom + gapBelowLogo
         : window.innerHeight * 0.5 - 274;
       var offset = Math.max(-160, Math.round(target - natural));
       shell.style.top = offset + 'px';
