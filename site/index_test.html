@@ -5211,6 +5211,24 @@ try {
   .music-bar-bottom-container .music-fx-btn {
     pointer-events: auto !important;
   }
+  #musicFxClose {
+    opacity: .62 !important;
+    pointer-events: auto !important;
+    color: #fff !important;
+    background: rgba(0, 0, 0, .28) !important;
+    border-radius: 50% !important;
+    width: 26px !important;
+    height: 26px !important;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+  #musicFxClose:hover {
+    opacity: 1 !important;
+    background: rgba(0, 0, 0, .48) !important;
+  }
+  #musicFxClose.auto-hidden {
+    opacity: .62 !important;
+  }
   @media (max-width: 768px) {
     .music-bar-bottom-container {
       width: 100vw !important;
@@ -7316,20 +7334,32 @@ function mbStop() {
   }
 }
 
-// 关闭按钮：停止律动动画
+// 关闭按钮：关闭 / 恢复律动动画
 let mbClosed = false;
+const mbCloseIcon = musicFxClose.innerHTML;
+const mbOpenIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg>';
+
 musicFxClose.addEventListener('click', (e) => {
-  mbClosed = true;
-  mbActive = false;
-  mbIdle = false;
-  musicBarBottom.classList.remove('active', 'idle');
-  if (mbHideTimer) clearTimeout(mbHideTimer);
-  musicFxClose.classList.add('auto-hidden');
-  if (mbRAF) { cancelAnimationFrame(mbRAF); mbRAF = null; }
-  mbCtx2.setTransform(1, 0, 0, 1, 0, 0);
-  mbCtx2.clearRect(0, 0, musicBarBottom.width, musicBarBottom.height);
-  const dpr4 = window.devicePixelRatio || 1;
-  mbCtx2.setTransform(dpr4, 0, 0, dpr4, 0, 0);
+  e.stopPropagation();
+  if (!mbClosed) {
+    mbClosed = true;
+    mbActive = false;
+    mbIdle = false;
+    musicBarBottom.classList.remove('active', 'idle');
+    if (mbHideTimer) clearTimeout(mbHideTimer);
+    if (mbRAF) { cancelAnimationFrame(mbRAF); mbRAF = null; }
+    mbCtx2.setTransform(1, 0, 0, 1, 0, 0);
+    mbCtx2.clearRect(0, 0, musicBarBottom.width, musicBarBottom.height);
+    const dpr4 = window.devicePixelRatio || 1;
+    mbCtx2.setTransform(dpr4, 0, 0, dpr4, 0, 0);
+    musicFxClose.innerHTML = mbOpenIcon;
+    musicFxClose.title = '开启律动栏';
+  } else {
+    mbClosed = false;
+    musicFxClose.innerHTML = mbCloseIcon;
+    musicFxClose.title = '关闭律动栏';
+    mbStart();
+  }
   e.currentTarget.blur();
 });
 
