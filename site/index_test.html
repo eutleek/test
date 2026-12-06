@@ -576,9 +576,14 @@ try {
 
   body.tabs-animating .link-card,
   body.tabs-animating .subcategory-title-card,
-  body.tabs-animating .tab-btn {
+  body.tabs-animating .tab-btn,
+  body.is-scrolling.is-scrolling.is-scrolling .link-card,
+  body.is-scrolling.is-scrolling.is-scrolling .ai-link-card,
+  body.is-scrolling.is-scrolling.is-scrolling .subcategory-title-card,
+  body.is-scrolling.is-scrolling.is-scrolling .tab-btn {
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
+    transition: none !important;
   }
 
   .tabs-toggle {
@@ -5533,8 +5538,8 @@ try {
       </div>
       <div class="footer-links">
         <a href="disclaimer.html" class="disclaimer-btn">免责声明</a>
-        <a href="https://m.baike.com/wikiid/7316069310949130294" class="disclaimer-btn" target="_blank" rel="noopener noreferrer">关于作者</a>
         <a href="thanks.html" class="disclaimer-btn">致谢</a>
+        <a href="https://m.baike.com/wikiid/7316069310949130294" class="disclaimer-btn" target="_blank" rel="noopener noreferrer">关于作者</a>
       </div>
     </div>
   </div>
@@ -5692,11 +5697,9 @@ const imageBackgrounds = [
     { id: '阑', name: '阑', url: 'wallpapers/52_阑.webp', thumb: 'thumbs/52_阑.webp' },
     { id: '汐', name: '汐', url: 'wallpapers/53_汐.webp', thumb: 'thumbs/53_汐.webp' },
     { id: '黛', name: '黛', url: 'wallpapers/54_黛.webp', thumb: 'thumbs/54_黛.webp' },
-    { id: '耀', name: '耀', url: 'wallpapers/55_耀.webp', thumb: 'thumbs/55_耀.webp' },
     { id: '婉', name: '婉', url: 'wallpapers/56_婉.webp', thumb: 'thumbs/56_婉.webp' },
     { id: '歌', name: '歌', url: 'wallpapers/57_歌.webp', thumb: 'thumbs/57_歌.webp' },
     { id: '速', name: '速', url: 'wallpapers/58_速.webp', thumb: 'thumbs/58_速.webp' },
-    { id: '焰', name: '焰', url: 'wallpapers/59_焰.webp', thumb: 'thumbs/59_焰.webp' },
     { id: '铳', name: '铳', url: 'wallpapers/60_铳.webp', thumb: 'thumbs/60_铳.webp' },
     { id: '墟', name: '墟', url: 'wallpapers/61_墟.webp', thumb: 'thumbs/61_墟.webp' },
     { id: '翼', name: '翼', url: 'wallpapers/62_翼.webp', thumb: 'thumbs/62_翼.webp' },
@@ -6306,7 +6309,36 @@ document.querySelector('.logo').addEventListener('click', function(e) {
     logoEl.classList.toggle('is-faded', window.scrollY > 24);
   };
   window.addEventListener('scroll', syncLogo, { passive: true });
+  window.addEventListener('touchend', syncLogo, { passive: true });
+  if ('onscrollend' in window) window.addEventListener('scrollend', syncLogo, { passive: true });
   syncLogo();
+})();
+
+// 滚动时临时关闭卡片磨砂，减少移动端合成开销
+(function() {
+  var timer = null;
+  var scrolling = false;
+  var stop = function() {
+    clearTimeout(timer);
+    scrolling = false;
+    document.body.classList.remove('is-scrolling');
+  };
+  window.addEventListener('scroll', function() {
+    if (!scrolling) {
+      scrolling = true;
+      document.body.classList.add('is-scrolling');
+    }
+    clearTimeout(timer);
+    timer = setTimeout(stop, 140);
+  }, { passive: true });
+  window.addEventListener('touchend', function() {
+    clearTimeout(timer);
+    timer = setTimeout(stop, 220);
+  }, { passive: true });
+  if ('onscrollend' in window) window.addEventListener('scrollend', function() {
+    clearTimeout(timer);
+    timer = setTimeout(stop, 120);
+  }, { passive: true });
 })();
 
   // 隐藏按钮：切换隐私模式（链接变透明）
@@ -8352,9 +8384,10 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
     function positionPlayerTop() {
       shell.style.top = '0px';
       var natural = shell.getBoundingClientRect().top + window.scrollY;
-      var target = window.innerHeight * 0.5 - 274;
       var logoEl = document.querySelector('.logo');
-      if (logoEl) target = Math.max(target, logoEl.getBoundingClientRect().bottom + window.scrollY + 43);
+      var target = logoEl
+        ? logoEl.getBoundingClientRect().bottom + window.scrollY + 43
+        : window.innerHeight * 0.5 - 274;
       var offset = Math.max(-160, Math.round(target - natural));
       shell.style.top = offset + 'px';
       var tabsEl = document.querySelector('.category-tabs');
