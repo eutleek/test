@@ -2574,6 +2574,193 @@ window.KISSTR_DATA_REST = [
             "description": "PC 单机游戏整合，绿色免安装"
           }
         ]
+      },
+      {
+        "name": "AI 游戏检测",
+        "description": "哪些游戏用了生成式 AI，一查便知。",
+        "links": [
+          {
+            "name": "GameDB.ai",
+            "url": "https://gamedb.ai/",
+            "description": "AI 披露游戏榜单，数据最全"
+          },
+          {
+            "name": "TryAIgame",
+            "url": "https://tryaigame.com/zh",
+            "description": "只留 AI 深度参与玩法的作品"
+          },
+          {
+            "name": "AI Transparency Index",
+            "url": "https://aitransparencyindex.com/",
+            "description": "披露原文检索与变更追踪"
+          },
+          {
+            "name": "SteamDB",
+            "url": "https://steamdb.info/instantsearch/",
+            "description": "按 AI 披露标签筛选或排除"
+          },
+          {
+            "name": "Flockbay",
+            "url": "https://flockbay.com/reports/ai-in-games",
+            "description": "6.2 万款游戏抽样研究报告"
+          },
+          {
+            "name": "SteamPeek",
+            "url": "https://steampeek.hu/",
+            "description": "老标签排序，仅作参考"
+          },
+          {
+            "name": "AI Warning for Steam",
+            "url": "https://chromewebstore.google.com/detail/ai-warning-for-steam/clegcobheppnnigaaeelfkeomjcngmnh",
+            "description": "扩展：查看并模糊披露游戏"
+          }
+        ]
+      },
+      {
+        "name": "上古卷轴5整合包",
+        "enName": "Skyrim Modlists",
+        "links": [
+          {
+            "name": "轮回整合包 V6.5",
+            "url": "https://bbs.3dmgame.com/thread-6070937-1-1.html",
+            "description": "自带本体，解压即玩，人物美化向"
+          },
+          {
+            "name": "绝伦整合 V6",
+            "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E4%BC%A6%E6%95%B4%E5%90%88",
+            "description": "B 站讨论度最高，集成热门模组"
+          },
+          {
+            "name": "烽火神话整合 9.0",
+            "url": "https://search.bilibili.com/all?keyword=%E7%83%BD%E7%81%AB%E7%A5%9E%E8%AF%9D",
+            "description": "战斗手感与稳定性见长"
+          },
+          {
+            "name": "天际旅途 / Lite",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%A7%AB%E7%A5%9E%E7%B9%94",
+            "description": "原版向，主包约 68G，附任务包"
+          },
+          {
+            "name": "主力整合 2.1",
+            "url": "https://search.bilibili.com/all?keyword=%E4%B8%BB%E5%8A%9B%E6%95%B4%E5%90%88",
+            "description": "只做人物与环境美化，新手向"
+          },
+          {
+            "name": "星光整合 3.0",
+            "url": "https://m.bilibili.com/opus/1188194791167361033",
+            "description": "重度魔改，压缩包 208G"
+          },
+          {
+            "name": "季梓虞整合",
+            "url": "https://search.bilibili.com/all?keyword=%E5%AD%A3%E6%A2%93%E8%99%9E",
+            "description": "模组量大，作者兼做实况"
+          },
+          {
+            "name": "5x 整合",
+            "url": "http://www.9damaogame.com/thread-136688-1-1.html",
+            "description": "136 个剧情任务、53 个随从"
+          },
+          {
+            "name": "Skyrim USMP",
+            "url": "https://bbs.3dmgame.com/thread-4200240-1-1.html",
+            "description": "主打终极稳定，模组出处透明"
+          },
+          {
+            "name": "LoreRim 汉化分流",
+            "url": "https://m.bilibili.com/opus/1155778770281431047",
+            "description": "Biggie Boss 原作的国内汉化"
+          },
+          {
+            "name": "无心整合",
+            "url": "https://mod.3dmgame.com/summary/1025",
+            "description": "老牌全能，装备技能全覆盖"
+          },
+          {
+            "name": "阳光整合",
+            "url": "https://mod.3dmgame.com/",
+            "description": "老牌新手向，低配可跑"
+          },
+          {
+            "name": "五神（污神）整合",
+            "url": "https://mod.3dmgame.com/",
+            "description": "人物美化向，按配置分档"
+          },
+          {
+            "name": "少女旅程 v2",
+            "url": "https://search.bilibili.com/all?keyword=%E5%B0%91%E5%A5%B3%E6%97%85%E7%A8%8B",
+            "description": "轻量美化，可选内容可关"
+          },
+          {
+            "name": "怀旧天际",
+            "url": "https://tieba.baidu.com/f?kw=%E4%B8%8A%E5%8F%A4%E5%8D%B7%E8%BD%B4",
+            "description": "面向怀旧体验的轻改包"
+          },
+          {
+            "name": "Nolvus",
+            "url": "https://www.nolvus.net/",
+            "description": "视觉系体量最大，Ultra 约 406G"
+          },
+          {
+            "name": "LoreRim",
+            "url": "https://www.nexusmods.com/skyrimspecialedition/mods/112590",
+            "description": "Requiem 加 EnaiRim 全面改写"
+          },
+          {
+            "name": "Gate to Sovngarde",
+            "url": "https://www.nexusmods.com/games/skyrimspecialedition/collections/qdurkx",
+            "description": "角色扮演优先，约 1900 模组"
+          },
+          {
+            "name": "Living Skyrim 4",
+            "url": "https://fgsmodlists.com/living-skyrim-4/",
+            "description": "四百余模组，最像非官方资料片"
+          },
+          {
+            "name": "Elysium Remastered",
+            "url": "https://www.nexusmods.com/skyrimspecialedition/mods/65080",
+            "description": "七百余模组，画面一致感强"
+          },
+          {
+            "name": "Aldrnari",
+            "url": "https://www.wabbajack.org/#/modlists/gallery",
+            "description": "宣称两千余模组，硬件要求最狠"
+          },
+          {
+            "name": "Librum",
+            "url": "https://www.wabbajack.org/#/modlists/gallery",
+            "description": "硬核生存，饥寒疾病为核心"
+          },
+          {
+            "name": "Wildlander",
+            "url": "https://www.wildlandermod.com/",
+            "description": "Requiem 生存路线，精神续作"
+          },
+          {
+            "name": "Serenity 2",
+            "url": "https://www.wabbajack.org/#/modlists/gallery",
+            "description": "最纯净的 Requiem 体验"
+          },
+          {
+            "name": "The Phoenix Flavour",
+            "url": "https://thephoenixflavour.com/",
+            "description": "原版增强标杆，文档最好"
+          },
+          {
+            "name": "Keizaal",
+            "url": "https://keiza.al/",
+            "description": "约 150 模组，对老硬件友好"
+          },
+          {
+            "name": "Septimus 3",
+            "url": "https://www.wabbajack.org/#/modlists/gallery",
+            "description": "SimonRim 机制加任务扩展"
+          },
+          {
+            "name": "Still in Skyrim",
+            "url": "https://www.nexusmods.com/skyrimspecialedition/mods/171497",
+            "description": "十五周年原版向，180G，8G 显存可跑"
+          }
+        ]
       }
     ]
   },
@@ -3907,23 +4094,1095 @@ window.KISSTR_DATA_REST = [
           }
         ]
       },
-      {
-        "name": "综合榜单",
+{
+        "name": "AI应用",
+        "enName": "AI Apps",
         "links": [
           {
-            "name": "新榜",
-            "url": "https://www.newrank.cn/",
-            "description": "全平台榜单与账号指数"
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com/",
+            "description": "全球最火AI对话应用，月活数亿，GPT-6 驱动，功能最全生态最强",
+            "_aiCompany": "OpenAI (美国)",
+            "_aiScore": 99,
+            "_aiTags": [
+              "对话助手",
+              "C端",
+              "全球第一"
+            ]
           },
           {
-            "name": "MCNDATA",
-            "url": "https://www.mcndata.cn/",
-            "description": "短视频综合榜与带货榜"
+            "name": "Claude",
+            "url": "https://claude.ai/",
+            "description": "Anthropic 对话助手网页版，长文本与推理见长，支持文件、代码与 Artifacts",
+            "_aiCompany": "Anthropic (美国)",
+            "_aiScore": 97,
+            "_aiTags": [
+              "闭源",
+              "长文本",
+              "安全对齐"
+            ]
           },
           {
-            "name": "克劳锐 TopKlout",
-            "url": "https://www.topklout.com/",
-            "description": "达人商业价值评估"
+            "name": "Gemini",
+            "url": "https://gemini.google.com/app",
+            "description": "Google 对话助手网页版，多模态与长上下文见长",
+            "_aiCompany": "Google (美国)",
+            "_aiScore": 89,
+            "_aiTags": [
+              "对话助手",
+              "Google生态",
+              "多模态"
+            ]
+          },
+          {
+            "name": "Grok",
+            "url": "https://grok.com/",
+            "description": "xAI 对话助手网页版，可实时抓取 X 平台信息，风格直接",
+            "_aiCompany": "xAI (美国)",
+            "_aiScore": 91,
+            "_aiTags": [
+              "闭源",
+              "实时搜索",
+              "X生态"
+            ]
+          },
+          {
+            "name": "DeepSeek",
+            "url": "https://chat.deepseek.com/",
+            "description": "深度求索对话助手网页版，免费，代码与推理能力突出",
+            "_aiCompany": "深度求索 DeepSeek (中国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "开源",
+              "代码强",
+              "高性价比"
+            ]
+          },
+          {
+            "name": "豆包 Doubao",
+            "url": "https://www.doubao.com/chat/",
+            "description": "国内C端体验最佳，月活破亿，多模态生成，办公模式强",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "对话助手",
+              "C端",
+              "字节系"
+            ]
+          },
+          {
+            "name": "Perplexity",
+            "url": "https://www.perplexity.ai",
+            "description": "AI搜索标杆，带引用来源回答，Deep Research深度研究功能强",
+            "_aiCompany": "Perplexity AI (美国)",
+            "_aiScore": 92,
+            "_aiTags": [
+              "AI搜索",
+              "引用来源",
+              "研究工具"
+            ]
+          },
+          {
+            "name": "文心一言 / 文心App",
+            "url": "https://yiyan.baidu.com",
+            "description": "国内月活最高AI应用，2亿+用户，统一入口整合百度全系AI能力",
+            "_aiCompany": "百度 Baidu (中国)",
+            "_aiScore": 89,
+            "_aiTags": [
+              "对话助手",
+              "百度系",
+              "国民级"
+            ]
+          },
+          {
+            "name": "腾讯元宝",
+            "url": "https://yuanbao.tencent.com",
+            "description": "微信内置AI助手，四引擎切换，文件交付能力强，阅后即焚隐私保护",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "对话助手",
+              "微信生态",
+              "国产"
+            ]
+          },
+          {
+            "name": "Microsoft Copilot",
+            "url": "https://copilot.microsoft.com",
+            "description": "微软官方AI助手，深度集成Windows/Office，企业用户量大",
+            "_aiCompany": "Microsoft (美国)",
+            "_aiScore": 88,
+            "_aiTags": [
+              "对话助手",
+              "微软生态",
+              "企业级"
+            ]
+          },
+          {
+            "name": "Poe",
+            "url": "https://poe.com",
+            "description": "多模型聚合平台，一个App用GPT/Claude/Gemini等所有模型",
+            "_aiCompany": "Quora (美国)",
+            "_aiScore": 86,
+            "_aiTags": [
+              "多模型聚合",
+              "平台型",
+              "海外"
+            ]
+          },
+          {
+            "name": "通义千问 App",
+            "url": "https://tongyi.aliyun.com",
+            "description": "阿里C端旗舰AI助手，统一千问品牌，开源模型也可体验",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "对话助手",
+              "阿里系",
+              "开源"
+            ]
+          },
+          {
+            "name": "Character.AI",
+            "url": "https://character.ai",
+            "description": "AI角色聊天鼻祖，2000万月活，Google软收购后仍独立运营",
+            "_aiCompany": "Character.AI (美国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "角色聊天",
+              "娱乐陪伴",
+              "海外"
+            ]
+          },
+          {
+            "name": "即梦 AI",
+            "url": "https://jimeng.jianying.com",
+            "description": "AI绘画+视频生成工具，Seedance/Seedream驱动，国内最火AI创作工具",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "AI绘画",
+              "视频生成",
+              "创作工具"
+            ]
+          },
+          {
+            "name": "通义听悟",
+            "url": "https://tingwu.aliyun.com",
+            "description": "已并入千问，独立 App 下线",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "会议纪要",
+              "语音转写",
+              "效率工具"
+            ]
+          },
+          {
+            "name": "ima 知识库",
+            "url": "https://ima.qq.com",
+            "description": "腾讯AI知识库工作台，上传本地文件/公众号构建专属知识库问答",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 80,
+            "_aiTags": [
+              "知识库",
+              "RAG",
+              "腾讯系"
+            ]
+          },
+          {
+            "name": "飞书 AI",
+            "url": "https://www.feishu.cn",
+            "description": "飞书内置AI，文档/会议/多维表格全场景智能辅助，办公首选",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 83,
+            "_aiTags": [
+              "办公AI",
+              "飞书生态",
+              "企业级"
+            ]
+          },
+          {
+            "name": "剪映 AI",
+            "url": "https://www.capcut.cn",
+            "description": "视频剪辑AI工具，AI脚本/AI数字人/智能剪辑，创作者必备",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "视频剪辑",
+              "创作工具",
+              "字节系"
+            ]
+          },
+          {
+            "name": "腾讯文档 AI",
+            "url": "https://docs.qq.com",
+            "description": "在线文档内置AI，智能写作/表格分析/PPT生成，办公效率工具",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "办公AI",
+              "文档工具",
+              "腾讯系"
+            ]
+          },
+          {
+            "name": "腾讯会议 AI",
+            "url": "https://meeting.tencent.com",
+            "description": "会议实时转写/智能纪要/实时翻译，混元大模型驱动",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "会议AI",
+              "效率工具",
+              "腾讯系"
+            ]
+          },
+          {
+            "name": "猫箱",
+            "url": "https://maoxiangai.com",
+            "description": "虚拟情感陪伴AI，角色对话丰富，字节系情感陪伴产品",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 76,
+            "_aiTags": [
+              "情感陪伴",
+              "角色聊天",
+              "字节系"
+            ]
+          },
+          {
+            "name": "星野",
+            "url": "https://www.xingyeai.com",
+            "description": "AI虚拟陪伴社交，Glow品牌重启版，年轻用户群体大",
+            "_aiCompany": "MiniMax (中国)",
+            "_aiScore": 77,
+            "_aiTags": [
+              "情感陪伴",
+              "社交",
+              "MiniMax"
+            ]
+          },
+          {
+            "name": "通义星尘",
+            "url": "https://tongyi.aliyun.com/xingchen",
+            "description": "角色定制平台，创建虚拟人设知识库，游戏教育陪伴场景",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 75,
+            "_aiTags": [
+              "角色定制",
+              "NPC",
+              "阿里系"
+            ]
+          },
+          {
+            "name": "DuMate",
+            "url": "https://dumate.baidu.com",
+            "description": "百度AI编程助手，文心大模型驱动，代码补全与调试",
+            "_aiCompany": "百度 Baidu (中国)",
+            "_aiScore": 73,
+            "_aiTags": [
+              "编程助手",
+              "百度系",
+              "IDE插件"
+            ]
+          },
+          {
+            "name": "HuggingChat",
+            "url": "https://huggingface.co/chat",
+            "description": "开源模型聊天平台，115+开源模型可体验，开发者社区活跃",
+            "_aiCompany": "Hugging Face (美国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "开源模型",
+              "社区",
+              "开发者"
+            ]
+          },
+          {
+            "name": "Meta AI",
+            "url": "https://ai.meta.com",
+            "description": "Meta社交内置AI，Instagram/WhatsApp/Facebook全系集成",
+            "_aiCompany": "Meta (美国)",
+            "_aiScore": 77,
+            "_aiTags": [
+              "社交内置",
+              "Meta生态",
+              "海外"
+            ]
+          },
+          {
+            "name": "Meta Muse",
+            "url": "https://www.meta.ai",
+            "description": "Meta 个人 Agent，代处理邮件/填表/购物/预约，2026-09 登顶美区 App Store",
+            "_aiCompany": "Meta (美国)",
+            "_aiScore": 88,
+            "_aiTags": [
+              "个人Agent",
+              "任务执行",
+              "海外"
+            ]
+          },
+          {
+            "name": "Notion AI",
+            "url": "https://www.notion.so/product/ai",
+            "description": "笔记与知识库内置AI，写作总结翻译全能，全球数千万用户",
+            "_aiCompany": "Notion Labs (美国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "笔记AI",
+              "效率工具",
+              "海外"
+            ]
+          },
+          {
+            "name": "Canva Magic Studio",
+            "url": "https://www.canva.com/magic-studio",
+            "description": "全球最大设计平台AI工具，图像视频PPT全场景，亿级用户",
+            "_aiCompany": "Canva (澳大利亚)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "设计AI",
+              "全场景",
+              "全球用户"
+            ]
+          },
+          {
+            "name": "Kimi App",
+            "url": "https://kimi.moonshot.cn",
+            "description": "Kimi官方客户端，长文档阅读与分析最强，科研办公首选",
+            "_aiCompany": "月之暗面 Moonshot AI (中国)",
+            "_aiScore": 91,
+            "_aiTags": [
+              "对话助手",
+              "长文档",
+              "国产"
+            ]
+          },
+          {
+            "name": "天工 AI App",
+            "url": "https://www.tiangong.cn",
+            "description": "天工大模型官方应用，搜索+创作+编程全功能，A股上市公司背景",
+            "_aiCompany": "昆仑万维 Kunlun (中国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "对话助手",
+              "全模态",
+              "A股上市"
+            ]
+          },
+          {
+            "name": "Handy",
+            "url": "https://github.com/cjpais/Handy",
+            "description": "开源语音转文字应用，完全本地运行"
+          },
+          {
+            "name": "Open Notebook",
+            "url": "https://github.com/lfnovo/open-notebook",
+            "description": "开源NotebookLM实现，更灵活可定制"
+          },
+          {
+            "name": "LobeChat",
+            "url": "https://github.com/lobehub/lobe-chat",
+            "description": "开源现代化 AI 聊天框架"
+          },
+          {
+            "name": "LibreChat",
+            "url": "https://github.com/danny-avila/LibreChat",
+            "description": "自托管开源聊天界面"
+          },
+          {
+            "name": "Chatbox",
+            "url": "https://github.com/Bin-Huang/chatbox",
+            "description": "跨平台桌面 AI 聊天客户端"
+          },
+          {
+            "name": "NextChat",
+            "url": "https://github.com/ChatGPTNextWeb/NextChat",
+            "description": "开源 Web 对话界面"
+          },
+          {
+            "name": "Cherry Studio",
+            "url": "https://github.com/CherryHQ/cherry-studio",
+            "description": "开源桌面 AI 助手客户端"
+          },
+          {
+            "name": "SillyTavern",
+            "url": "https://github.com/SillyTavern/SillyTavern",
+            "description": "角色扮演向 AI 聊天前端"
+          }
+        ]
+      },
+      {
+        "name": "大模型",
+        "enName": "LLM",
+        "links": [
+          {
+            "name": "GPT-6 Astra",
+            "url": "https://openai.com",
+            "description": "OpenAI 2026-09 最新旗舰，推理/代码/多模态全面升级，生态最完善",
+            "_aiCompany": "OpenAI (美国)",
+            "_aiScore": 99,
+            "_aiTags": [
+              "闭源",
+              "多模态",
+              "API"
+            ]
+          },
+          {
+            "name": "Claude Fable 5",
+            "url": "https://www.anthropic.com",
+            "description": "Anthropic 2026-06 旗舰，当前 Agent 榜第一，知识工作与推理天花板",
+            "_aiCompany": "Anthropic (美国)",
+            "_aiScore": 97,
+            "_aiTags": [
+              "闭源",
+              "长文本",
+              "安全对齐"
+            ]
+          },
+          {
+            "name": "Gemini 3.8 Pro",
+            "url": "https://deepmind.google",
+            "description": "Google 最新旗舰多模态，超长上下文，原生集成 Google 搜索",
+            "_aiCompany": "Google DeepMind (美国)",
+            "_aiScore": 96,
+            "_aiTags": [
+              "闭源",
+              "多模态",
+              "超长上下文"
+            ]
+          },
+          {
+            "name": "Grok 4.6",
+            "url": "https://x.ai",
+            "description": "马斯克旗下，实时信息与社交趋势理解强，幽默风格独特，Grok 5 尚未发布",
+            "_aiCompany": "xAI (美国)",
+            "_aiScore": 91,
+            "_aiTags": [
+              "闭源",
+              "实时搜索",
+              "X生态"
+            ]
+          },
+          {
+            "name": "GLM-5.3",
+            "url": "https://www.zhipuai.cn",
+            "description": "智谱最新旗舰，当前最强开源权重之一，中文推理与 Agent 能力领先",
+            "_aiCompany": "智谱AI Zhipu (中国)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "部分开源",
+              "中文推理",
+              "Agent能力"
+            ]
+          },
+          {
+            "name": "Mistral 系列",
+            "url": "https://mistral.ai",
+            "description": "欧洲AI代表，高效推理，代码模型Devstral突出，Apache 2.0开源",
+            "_aiCompany": "Mistral AI (法国)",
+            "_aiScore": 87,
+            "_aiTags": [
+              "开源",
+              "高效推理",
+              "欧洲"
+            ]
+          },
+          {
+            "name": "混元 Hy3",
+            "url": "https://hunyuan.tencent.com",
+            "description": "MoE架构2950亿参数，登顶OpenRouter全球调用量榜，微信生态深度打通",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "闭源",
+              "MoE架构",
+              "社交生态"
+            ]
+          },
+          {
+            "name": "DeepSeek V4",
+            "url": "https://www.deepseek.com",
+            "description": "DeepSeek 最新一代，代码榜登顶，开源高性价比，开发者社区活跃",
+            "_aiCompany": "深度求索 DeepSeek (中国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "开源",
+              "代码强",
+              "高性价比"
+            ]
+          },
+          {
+            "name": "星火 X2",
+            "url": "https://xinghuo.xfyun.cn",
+            "description": "语音技术积淀深厚，教育医疗行业落地多，多模态交互成熟",
+            "_aiCompany": "科大讯飞 iFlytek (中国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "闭源",
+              "语音AI",
+              "教育医疗"
+            ]
+          },
+          {
+            "name": "Command R+",
+            "url": "https://cohere.com",
+            "description": "企业级RAG专长，检索增强生成领先，适合企业知识库场景",
+            "_aiCompany": "Cohere (加拿大)",
+            "_aiScore": 83,
+            "_aiTags": [
+              "闭源",
+              "RAG专长",
+              "企业级"
+            ]
+          },
+          {
+            "name": "Gemma 4",
+            "url": "https://ai.google.dev/gemma",
+            "description": "Google 2026-04 最新开源模型，Apache 2.0，多模态，端侧部署友好",
+            "_aiCompany": "Google (美国)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "开源",
+              "轻量高效",
+              "Google技术"
+            ]
+          },
+          {
+            "name": "Phi-4",
+            "url": "https://azure.microsoft.com",
+            "description": "微软小模型天花板，参数小能力强，边缘设备部署首选",
+            "_aiCompany": "Microsoft (美国)",
+            "_aiScore": 81,
+            "_aiTags": [
+              "开源",
+              "小模型",
+              "边缘部署"
+            ]
+          },
+          {
+            "name": "MiniMax 海螺",
+            "url": "https://www.minimaxi.com",
+            "description": "品牌统一为 MiniMax，视频能力突出",
+            "_aiCompany": "MiniMax (中国)",
+            "_aiScore": 81,
+            "_aiTags": [
+              "闭源",
+              "多模态",
+              "音视频"
+            ]
+          },
+          {
+            "name": "阶跃星辰 Step-2",
+            "url": "https://www.stepfun.com",
+            "description": "多模态生成质量高，角色扮演类产品经验丰富，技术迭代快",
+            "_aiCompany": "阶跃星辰 StepFun (中国)",
+            "_aiScore": 80,
+            "_aiTags": [
+              "闭源",
+              "多模态",
+              "角色扮演"
+            ]
+          },
+          {
+            "name": "百川 Baichuan 4",
+            "url": "https://www.baichuan-ai.com",
+            "description": "王小川创立，中文理解扎实，开源闭源双线布局，行业落地广",
+            "_aiCompany": "百川智能 Baichuan (中国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "部分开源",
+              "中文理解",
+              "行业落地"
+            ]
+          },
+          {
+            "name": "日日新 SenseNova",
+            "url": "https://platform.sensenova.cn",
+            "description": "计算机视觉出身，多模态理解强，企业级服务完善",
+            "_aiCompany": "商汤科技 SenseTime (中国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "闭源",
+              "视觉AI",
+              "企业级"
+            ]
+          },
+          {
+            "name": "Midjourney V8.2",
+            "url": "https://www.midjourney.com",
+            "description": "AI 绘画艺术标杆，光影构图顶级，2026-07 默认版，个性化与美学升级",
+            "_aiCompany": "Midjourney Inc. (美国)",
+            "_aiScore": 88,
+            "_aiTags": [
+              "图像生成",
+              "艺术级",
+              "云端订阅"
+            ]
+          },
+          {
+            "name": "FLUX 2 Pro",
+            "url": "https://blackforestlabs.ai",
+            "description": "Stable Diffusion原班人马打造，开源图像生成新王，4MP分辨率，写实人像突出",
+            "_aiCompany": "Black Forest Labs (德国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "图像生成",
+              "开源",
+              "开发者友好"
+            ]
+          },
+          {
+            "name": "Runway Gen-4.5",
+            "url": "https://runwayml.com",
+            "description": "电影级AI视频生成，摄像机运动控制专业，角色一致性强，影视级工具链",
+            "_aiCompany": "Runway ML (美国)",
+            "_aiScore": 83,
+            "_aiTags": [
+              "视频生成",
+              "电影级",
+              "专业工具"
+            ]
+          },
+          {
+            "name": "Suno V5",
+            "url": "https://suno.com",
+            "description": "AI 音乐生成市场第一，2026-09 发布 V5，录音室级音质，完整歌曲含人声",
+            "_aiCompany": "Suno Inc. (美国)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "音乐生成",
+              "人声演唱",
+              "市场第一"
+            ]
+          },
+          {
+            "name": "Stable Diffusion 3",
+            "url": "https://stability.ai",
+            "description": "开源图像生成鼻祖，完全本地部署可控性强，自定义模型LoRA生态最丰富",
+            "_aiCompany": "Stability AI (英国)",
+            "_aiScore": 80,
+            "_aiTags": [
+              "图像生成",
+              "开源",
+              "本地部署"
+            ]
+          },
+          {
+            "name": "Pika 2.2",
+            "url": "https://pika.art",
+            "description": "短视频AI生成神器，社交内容创作首选，特效丰富上手快，性价比高",
+            "_aiCompany": "Pika Labs (美国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "视频生成",
+              "短视频",
+              "创作者工具"
+            ]
+          },
+          {
+            "name": "Udio",
+            "url": "https://www.udio.com",
+            "description": "高保真AI音乐生成，器乐音质突出，48kHz立体声输出，专业音乐制作人首选",
+            "_aiCompany": "Udio (美国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "音乐生成",
+              "高保真",
+              "专业级"
+            ]
+          },
+          {
+            "name": "通义万相 Wan 3.0",
+            "url": "https://tongyi.aliyun.com/wan",
+            "description": "阿里视频生成旗舰，原生 30 秒视频，四模态参考，图声文全要素",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "图像生成",
+              "多模态",
+              "阿里系"
+            ]
+          },
+          {
+            "name": "文心一格",
+            "url": "https://yige.baidu.com",
+            "description": "已并入文心 App，独立入口停用",
+            "_aiCompany": "百度 Baidu (中国)",
+            "_aiScore": 75,
+            "_aiTags": [
+              "图像生成",
+              "百度系",
+              "已整合"
+            ]
+          },
+          {
+            "name": "DeepSeek-V3",
+            "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+            "description": "深度求索开源大语言模型"
+          },
+          {
+            "name": "Llama 3.1",
+            "url": "https://github.com/meta-llama/llama3",
+            "description": "Meta 开源大语言模型"
+          },
+          {
+            "name": "Mistral-7B",
+            "url": "https://github.com/mistralai",
+            "description": "欧洲 Mistral 开源 7B 模型"
+          },
+          {
+            "name": "Gemma 2",
+            "url": "https://github.com/google/gemma.cpp",
+            "description": "谷歌开源轻量大模型"
+          }
+        ]
+      },
+      {
+        "name": "AI Agent",
+        "enName": "AI Agent",
+        "links": [
+          {
+            "name": "扣子 Coze",
+            "url": "https://www.coze.cn",
+            "description": "零代码搭 Agent；企业版将下线，个人版仍可用",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 95,
+            "_aiTags": [
+              "低代码",
+              "插件生态",
+              "C端"
+            ]
+          },
+          {
+            "name": "Cursor Agent",
+            "url": "https://cursor.sh",
+            "description": "AI代码编辑器Agent，全项目理解与重构，开发者首选编程智能体",
+            "_aiCompany": "Anysphere (美国)",
+            "_aiScore": 92,
+            "_aiTags": [
+              "编程Agent",
+              "代码重构",
+              "IDE"
+            ]
+          },
+          {
+            "name": "Microsoft Copilot Studio",
+            "url": "https://www.microsoft.com/copilot",
+            "description": "企业级Agent构建平台，深度集成Office 365生态，企业首选",
+            "_aiCompany": "Microsoft (美国)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "企业级",
+              "Office集成",
+              "低代码"
+            ]
+          },
+          {
+            "name": "通义灵码 / Qoder",
+            "url": "https://tongyi.aliyun.com/lingma",
+            "description": "专注编程Agent，代码生成解释优化，IDE插件日活超200万",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 87,
+            "_aiTags": [
+              "编程Agent",
+              "代码补全",
+              "IDE插件"
+            ]
+          },
+          {
+            "name": "Zapier Central",
+            "url": "https://zapier.com/central",
+            "description": "工作流自动化Agent，连接5000+应用，企业级自动化首选",
+            "_aiCompany": "Zapier (美国)",
+            "_aiScore": 85,
+            "_aiTags": [
+              "工作流",
+              "SaaS集成",
+              "企业级"
+            ]
+          },
+          {
+            "name": "TRAE",
+            "url": "https://trae.ai",
+            "description": "AI研发工具IDE，对标Claude Code完整矩阵，字节内部全量使用",
+            "_aiCompany": "字节跳动 ByteDance (中国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "编程IDE",
+              "研发工具",
+              "字节系"
+            ]
+          },
+          {
+            "name": "WorkBuddy / CodeBuddy",
+            "url": "https://workbuddy.qq.com",
+            "description": "腾讯AI工作台，办公+编程双Agent，混元Hy3驱动，文件交付能力强",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "办公Agent",
+              "编程Agent",
+              "腾讯系"
+            ]
+          },
+          {
+            "name": "QClaw / ClawPro",
+            "url": "https://qclaw.qq.com",
+            "description": "⚠️ 12月24日停运，可迁 WorkBuddy",
+            "_aiCompany": "腾讯 Tencent (中国)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "本地助手",
+              "微信直连",
+              "效率工具"
+            ]
+          },
+          {
+            "name": "Relevance AI Agents",
+            "url": "https://relevanceai.com/agents",
+            "description": "无代码开发环境，轻松实现智能体团队任务自动化",
+            "_aiCompany": "Relevance AI (澳大利亚)",
+            "_aiScore": 82,
+            "_aiTags": [
+              "无代码",
+              "团队协作",
+              "自动化"
+            ]
+          },
+          {
+            "name": "Salesforce Agent Builder",
+            "url": "https://www.salesforce.com",
+            "description": "CRM场景Agent，低代码构建，销售客服场景深度优化",
+            "_aiCompany": "Salesforce (美国)",
+            "_aiScore": 81,
+            "_aiTags": [
+              "CRM",
+              "低代码",
+              "企业级"
+            ]
+          },
+          {
+            "name": "Voiceflow",
+            "url": "https://www.voiceflow.com",
+            "description": "对话式Agent设计平台，客服机器人首选，团队协作功能强",
+            "_aiCompany": "Voiceflow (加拿大)",
+            "_aiScore": 80,
+            "_aiTags": [
+              "对话设计",
+              "客服机器人",
+              "协作"
+            ]
+          },
+          {
+            "name": "蚂蚁数科 Agentar",
+            "url": "https://www.antgroup.com",
+            "description": "全栈式智能体开发平台，贯通算力调度数据治理模型训推全链路",
+            "_aiCompany": "蚂蚁集团 Ant Group (中国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "全栈平台",
+              "企业级",
+              "金融"
+            ]
+          },
+          {
+            "name": "文心千帆智能体平台",
+            "url": "https://qianfan.cloud.baidu.com",
+            "description": "百度企业级Agent开发平台，30万+企业客户，行业模型丰富",
+            "_aiCompany": "百度 Baidu (中国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "企业级",
+              "百度系",
+              "行业模型"
+            ]
+          },
+          {
+            "name": "Betteryeah",
+            "url": "https://www.betteryeah.com",
+            "description": "零门槛Agent平台，Agent Store应用商店模式，上手极快",
+            "_aiCompany": "前阿里团队 (中国)",
+            "_aiScore": 78,
+            "_aiTags": [
+              "零门槛",
+              "应用商店",
+              "C端"
+            ]
+          },
+          {
+            "name": "Wegic",
+            "url": "https://js.design",
+            "description": "对话式网页设计开发Agent，自然语言描述需求直接生成网页",
+            "_aiCompany": "即时设计 (中国)",
+            "_aiScore": 77,
+            "_aiTags": [
+              "网页设计",
+              "低代码",
+              "设计工具"
+            ]
+          },
+          {
+            "name": "MindStudio",
+            "url": "https://www.mindstudio.ai",
+            "description": "无代码AI Agent搭建平台，200+模型与千级集成，企业与高校客户广泛",
+            "_aiCompany": "MindStudio (美国)",
+            "_aiScore": 76,
+            "_aiTags": [
+              "无代码",
+              "Agent搭建",
+              "企业级"
+            ]
+          },
+          {
+            "name": "百炼平台",
+            "url": "https://bailian.aliyun.com",
+            "description": "阿里云企业级Agent开发平台，一键部署Serverless推理，开发者友好",
+            "_aiCompany": "阿里巴巴 Alibaba (中国)",
+            "_aiScore": 80,
+            "_aiTags": [
+              "企业级",
+              "云原生",
+              "阿里系"
+            ]
+          },
+          {
+            "name": "Devin Desktop",
+            "url": "https://devin.ai",
+            "description": "全球首个自主AI软件工程师，独立完成PR与代码任务，云沙箱运行；Cognition 2025年收购Windsurf剩余资产",
+            "_aiCompany": "Cognition AI (美国)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "自主编程",
+              "AI工程师",
+              "云端运行"
+            ]
+          },
+          {
+            "name": "GitHub Copilot",
+            "url": "https://github.com/copilot",
+            "description": "代码补全市场第一，VS Code原生集成，企业用户量最大，生态最完善",
+            "_aiCompany": "GitHub / Microsoft (美国)",
+            "_aiScore": 89,
+            "_aiTags": [
+              "代码补全",
+              "IDE集成",
+              "微软生态"
+            ]
+          },
+          {
+            "name": "Gemini Code Assist",
+            "url": "https://cloud.google.com/products/gemini/code-assist",
+            "description": "Google官方编程助手，GCP深度集成，支持VS Code/JetBrains双平台",
+            "_aiCompany": "Google (美国)",
+            "_aiScore": 83,
+            "_aiTags": [
+              "编程助手",
+              "Google云",
+              "IDE插件"
+            ]
+          },
+          {
+            "name": "Cline",
+            "url": "https://github.com/cline/cline",
+            "description": "VS Code最强开源Agent插件，支持多模型，文件编辑终端操作全自动化",
+            "_aiCompany": "开源社区 (美国)",
+            "_aiScore": 79,
+            "_aiTags": [
+              "开源",
+              "VS Code",
+              "自主编程"
+            ]
+          },
+          {
+            "name": "Aider",
+            "url": "https://aider.chat",
+            "description": "命令行编程Agent，Apache 2.0开源，Git集成好，支持本地大模型",
+            "_aiCompany": "Aider (美国)",
+            "_aiScore": 77,
+            "_aiTags": [
+              "开源",
+              "CLI",
+              "本地部署"
+            ]
+          },
+          {
+            "name": "Continue",
+            "url": "https://www.continue.dev",
+            "description": "开源VS Code插件，BYO模型完全免费，支持所有主流大模型",
+            "_aiCompany": "Continue Dev (美国)",
+            "_aiScore": 76,
+            "_aiTags": [
+              "开源",
+              "VS Code",
+              "免费"
+            ]
+          },
+          {
+            "name": "Manus",
+            "url": "https://manus.im",
+            "description": "通用型AI Agent，自主完成研究/建站/做PPT/游戏等多步任务并交付完整成果，2.0已发布",
+            "_aiCompany": "Butterfly Effect (新加坡)",
+            "_aiScore": 90,
+            "_aiTags": [
+              "通用Agent",
+              "自主任务",
+              "云端运行"
+            ]
+          },
+          {
+            "name": "Lovable",
+            "url": "https://lovable.dev",
+            "description": "瑞典氛围编程平台，自然语言生成完整全栈应用，8个月ARR破1亿美元的AI独角兽",
+            "_aiCompany": "Lovable (瑞典)",
+            "_aiScore": 88,
+            "_aiTags": [
+              "应用构建",
+              "氛围编程",
+              "全栈生成"
+            ]
+          },
+          {
+            "name": "Genspark",
+            "url": "https://www.genspark.ai",
+            "description": "一站式AI工作空间Super Agent，自动完成研究/文档/表格/幻灯片，与微软战略合作",
+            "_aiCompany": "MainFunc (美国)",
+            "_aiScore": 84,
+            "_aiTags": [
+              "AI工作空间",
+              "Super Agent",
+              "自动化"
+            ]
+          },
+          {
+            "name": "AutoGPT",
+            "url": "https://github.com/Significant-Gravitas/AutoGPT",
+            "description": "自主任务执行 AI 智能体"
+          },
+          {
+            "name": "CrewAI",
+            "url": "https://github.com/crewAIInc/crewAI",
+            "description": "多智能体协作编排框架"
+          },
+          {
+            "name": "AutoGen",
+            "url": "https://github.com/microsoft/autogen",
+            "description": "微软开源多智能体框架"
+          },
+          {
+            "name": "LangGraph",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "description": "基于图的 LLM 智能体编排"
+          },
+          {
+            "name": "MetaGPT",
+            "url": "https://github.com/FoundationAgents/MetaGPT",
+            "description": "多角色协作软件智能体"
+          },
+          {
+            "name": "OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "description": "开源 AI 软件开发智能体"
           }
         ]
       }
@@ -23696,1105 +24955,7 @@ window.KISSTR_DATA_REST = [
       }
     ]
   },
-  {
-    "name": "全球 AI",
-    "icon": "🌐",
-    "color": "linear-gradient(135deg, #00d4ff, #7b2ff7)",
-    "subcategories": [
-      {
-        "name": "AI应用",
-        "enName": "AI Apps",
-        "links": [
-          {
-            "name": "ChatGPT",
-            "url": "https://chatgpt.com/",
-            "description": "全球最火AI对话应用，月活数亿，GPT-6 驱动，功能最全生态最强",
-            "_aiCompany": "OpenAI (美国)",
-            "_aiScore": 99,
-            "_aiTags": [
-              "对话助手",
-              "C端",
-              "全球第一"
-            ]
-          },
-          {
-            "name": "Claude",
-            "url": "https://claude.ai/",
-            "description": "Anthropic 对话助手网页版，长文本与推理见长，支持文件、代码与 Artifacts",
-            "_aiCompany": "Anthropic (美国)",
-            "_aiScore": 97,
-            "_aiTags": [
-              "闭源",
-              "长文本",
-              "安全对齐"
-            ]
-          },
-          {
-            "name": "Gemini",
-            "url": "https://gemini.google.com/app",
-            "description": "Google 对话助手网页版，多模态与长上下文见长",
-            "_aiCompany": "Google (美国)",
-            "_aiScore": 89,
-            "_aiTags": [
-              "对话助手",
-              "Google生态",
-              "多模态"
-            ]
-          },
-          {
-            "name": "Grok",
-            "url": "https://grok.com/",
-            "description": "xAI 对话助手网页版，可实时抓取 X 平台信息，风格直接",
-            "_aiCompany": "xAI (美国)",
-            "_aiScore": 91,
-            "_aiTags": [
-              "闭源",
-              "实时搜索",
-              "X生态"
-            ]
-          },
-          {
-            "name": "DeepSeek",
-            "url": "https://chat.deepseek.com/",
-            "description": "深度求索对话助手网页版，免费，代码与推理能力突出",
-            "_aiCompany": "深度求索 DeepSeek (中国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "开源",
-              "代码强",
-              "高性价比"
-            ]
-          },
-          {
-            "name": "豆包 Doubao",
-            "url": "https://www.doubao.com/chat/",
-            "description": "国内C端体验最佳，月活破亿，多模态生成，办公模式强",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "对话助手",
-              "C端",
-              "字节系"
-            ]
-          },
-          {
-            "name": "Perplexity",
-            "url": "https://www.perplexity.ai",
-            "description": "AI搜索标杆，带引用来源回答，Deep Research深度研究功能强",
-            "_aiCompany": "Perplexity AI (美国)",
-            "_aiScore": 92,
-            "_aiTags": [
-              "AI搜索",
-              "引用来源",
-              "研究工具"
-            ]
-          },
-          {
-            "name": "文心一言 / 文心App",
-            "url": "https://yiyan.baidu.com",
-            "description": "国内月活最高AI应用，2亿+用户，统一入口整合百度全系AI能力",
-            "_aiCompany": "百度 Baidu (中国)",
-            "_aiScore": 89,
-            "_aiTags": [
-              "对话助手",
-              "百度系",
-              "国民级"
-            ]
-          },
-          {
-            "name": "腾讯元宝",
-            "url": "https://yuanbao.tencent.com",
-            "description": "微信内置AI助手，四引擎切换，文件交付能力强，阅后即焚隐私保护",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "对话助手",
-              "微信生态",
-              "国产"
-            ]
-          },
-          {
-            "name": "Microsoft Copilot",
-            "url": "https://copilot.microsoft.com",
-            "description": "微软官方AI助手，深度集成Windows/Office，企业用户量大",
-            "_aiCompany": "Microsoft (美国)",
-            "_aiScore": 88,
-            "_aiTags": [
-              "对话助手",
-              "微软生态",
-              "企业级"
-            ]
-          },
-          {
-            "name": "Poe",
-            "url": "https://poe.com",
-            "description": "多模型聚合平台，一个App用GPT/Claude/Gemini等所有模型",
-            "_aiCompany": "Quora (美国)",
-            "_aiScore": 86,
-            "_aiTags": [
-              "多模型聚合",
-              "平台型",
-              "海外"
-            ]
-          },
-          {
-            "name": "通义千问 App",
-            "url": "https://tongyi.aliyun.com",
-            "description": "阿里C端旗舰AI助手，统一千问品牌，开源模型也可体验",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "对话助手",
-              "阿里系",
-              "开源"
-            ]
-          },
-          {
-            "name": "Character.AI",
-            "url": "https://character.ai",
-            "description": "AI角色聊天鼻祖，2000万月活，Google软收购后仍独立运营",
-            "_aiCompany": "Character.AI (美国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "角色聊天",
-              "娱乐陪伴",
-              "海外"
-            ]
-          },
-          {
-            "name": "即梦 AI",
-            "url": "https://jimeng.jianying.com",
-            "description": "AI绘画+视频生成工具，Seedance/Seedream驱动，国内最火AI创作工具",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "AI绘画",
-              "视频生成",
-              "创作工具"
-            ]
-          },
-          {
-            "name": "通义听悟",
-            "url": "https://tingwu.aliyun.com",
-            "description": "已并入千问，独立 App 下线",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "会议纪要",
-              "语音转写",
-              "效率工具"
-            ]
-          },
-          {
-            "name": "ima 知识库",
-            "url": "https://ima.qq.com",
-            "description": "腾讯AI知识库工作台，上传本地文件/公众号构建专属知识库问答",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 80,
-            "_aiTags": [
-              "知识库",
-              "RAG",
-              "腾讯系"
-            ]
-          },
-          {
-            "name": "飞书 AI",
-            "url": "https://www.feishu.cn",
-            "description": "飞书内置AI，文档/会议/多维表格全场景智能辅助，办公首选",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 83,
-            "_aiTags": [
-              "办公AI",
-              "飞书生态",
-              "企业级"
-            ]
-          },
-          {
-            "name": "剪映 AI",
-            "url": "https://www.capcut.cn",
-            "description": "视频剪辑AI工具，AI脚本/AI数字人/智能剪辑，创作者必备",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "视频剪辑",
-              "创作工具",
-              "字节系"
-            ]
-          },
-          {
-            "name": "腾讯文档 AI",
-            "url": "https://docs.qq.com",
-            "description": "在线文档内置AI，智能写作/表格分析/PPT生成，办公效率工具",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "办公AI",
-              "文档工具",
-              "腾讯系"
-            ]
-          },
-          {
-            "name": "腾讯会议 AI",
-            "url": "https://meeting.tencent.com",
-            "description": "会议实时转写/智能纪要/实时翻译，混元大模型驱动",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "会议AI",
-              "效率工具",
-              "腾讯系"
-            ]
-          },
-          {
-            "name": "猫箱",
-            "url": "https://maoxiangai.com",
-            "description": "虚拟情感陪伴AI，角色对话丰富，字节系情感陪伴产品",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 76,
-            "_aiTags": [
-              "情感陪伴",
-              "角色聊天",
-              "字节系"
-            ]
-          },
-          {
-            "name": "星野",
-            "url": "https://www.xingyeai.com",
-            "description": "AI虚拟陪伴社交，Glow品牌重启版，年轻用户群体大",
-            "_aiCompany": "MiniMax (中国)",
-            "_aiScore": 77,
-            "_aiTags": [
-              "情感陪伴",
-              "社交",
-              "MiniMax"
-            ]
-          },
-          {
-            "name": "通义星尘",
-            "url": "https://tongyi.aliyun.com/xingchen",
-            "description": "角色定制平台，创建虚拟人设知识库，游戏教育陪伴场景",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 75,
-            "_aiTags": [
-              "角色定制",
-              "NPC",
-              "阿里系"
-            ]
-          },
-          {
-            "name": "DuMate",
-            "url": "https://dumate.baidu.com",
-            "description": "百度AI编程助手，文心大模型驱动，代码补全与调试",
-            "_aiCompany": "百度 Baidu (中国)",
-            "_aiScore": 73,
-            "_aiTags": [
-              "编程助手",
-              "百度系",
-              "IDE插件"
-            ]
-          },
-          {
-            "name": "HuggingChat",
-            "url": "https://huggingface.co/chat",
-            "description": "开源模型聊天平台，115+开源模型可体验，开发者社区活跃",
-            "_aiCompany": "Hugging Face (美国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "开源模型",
-              "社区",
-              "开发者"
-            ]
-          },
-          {
-            "name": "Meta AI",
-            "url": "https://ai.meta.com",
-            "description": "Meta社交内置AI，Instagram/WhatsApp/Facebook全系集成",
-            "_aiCompany": "Meta (美国)",
-            "_aiScore": 77,
-            "_aiTags": [
-              "社交内置",
-              "Meta生态",
-              "海外"
-            ]
-          },
-          {
-            "name": "Meta Muse",
-            "url": "https://www.meta.ai",
-            "description": "Meta 个人 Agent，代处理邮件/填表/购物/预约，2026-09 登顶美区 App Store",
-            "_aiCompany": "Meta (美国)",
-            "_aiScore": 88,
-            "_aiTags": [
-              "个人Agent",
-              "任务执行",
-              "海外"
-            ]
-          },
-          {
-            "name": "Notion AI",
-            "url": "https://www.notion.so/product/ai",
-            "description": "笔记与知识库内置AI，写作总结翻译全能，全球数千万用户",
-            "_aiCompany": "Notion Labs (美国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "笔记AI",
-              "效率工具",
-              "海外"
-            ]
-          },
-          {
-            "name": "Canva Magic Studio",
-            "url": "https://www.canva.com/magic-studio",
-            "description": "全球最大设计平台AI工具，图像视频PPT全场景，亿级用户",
-            "_aiCompany": "Canva (澳大利亚)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "设计AI",
-              "全场景",
-              "全球用户"
-            ]
-          },
-          {
-            "name": "Kimi App",
-            "url": "https://kimi.moonshot.cn",
-            "description": "Kimi官方客户端，长文档阅读与分析最强，科研办公首选",
-            "_aiCompany": "月之暗面 Moonshot AI (中国)",
-            "_aiScore": 91,
-            "_aiTags": [
-              "对话助手",
-              "长文档",
-              "国产"
-            ]
-          },
-          {
-            "name": "天工 AI App",
-            "url": "https://www.tiangong.cn",
-            "description": "天工大模型官方应用，搜索+创作+编程全功能，A股上市公司背景",
-            "_aiCompany": "昆仑万维 Kunlun (中国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "对话助手",
-              "全模态",
-              "A股上市"
-            ]
-          },
-          {
-            "name": "Handy",
-            "url": "https://github.com/cjpais/Handy",
-            "description": "开源语音转文字应用，完全本地运行"
-          },
-          {
-            "name": "Open Notebook",
-            "url": "https://github.com/lfnovo/open-notebook",
-            "description": "开源NotebookLM实现，更灵活可定制"
-          },
-          {
-            "name": "LobeChat",
-            "url": "https://github.com/lobehub/lobe-chat",
-            "description": "开源现代化 AI 聊天框架"
-          },
-          {
-            "name": "LibreChat",
-            "url": "https://github.com/danny-avila/LibreChat",
-            "description": "自托管开源聊天界面"
-          },
-          {
-            "name": "Chatbox",
-            "url": "https://github.com/Bin-Huang/chatbox",
-            "description": "跨平台桌面 AI 聊天客户端"
-          },
-          {
-            "name": "NextChat",
-            "url": "https://github.com/ChatGPTNextWeb/NextChat",
-            "description": "开源 Web 对话界面"
-          },
-          {
-            "name": "Cherry Studio",
-            "url": "https://github.com/CherryHQ/cherry-studio",
-            "description": "开源桌面 AI 助手客户端"
-          },
-          {
-            "name": "SillyTavern",
-            "url": "https://github.com/SillyTavern/SillyTavern",
-            "description": "角色扮演向 AI 聊天前端"
-          }
-        ]
-      },
-      {
-        "name": "大模型",
-        "enName": "LLM",
-        "links": [
-          {
-            "name": "GPT-6 Astra",
-            "url": "https://openai.com",
-            "description": "OpenAI 2026-09 最新旗舰，推理/代码/多模态全面升级，生态最完善",
-            "_aiCompany": "OpenAI (美国)",
-            "_aiScore": 99,
-            "_aiTags": [
-              "闭源",
-              "多模态",
-              "API"
-            ]
-          },
-          {
-            "name": "Claude Fable 5",
-            "url": "https://www.anthropic.com",
-            "description": "Anthropic 2026-06 旗舰，当前 Agent 榜第一，知识工作与推理天花板",
-            "_aiCompany": "Anthropic (美国)",
-            "_aiScore": 97,
-            "_aiTags": [
-              "闭源",
-              "长文本",
-              "安全对齐"
-            ]
-          },
-          {
-            "name": "Gemini 3.8 Pro",
-            "url": "https://deepmind.google",
-            "description": "Google 最新旗舰多模态，超长上下文，原生集成 Google 搜索",
-            "_aiCompany": "Google DeepMind (美国)",
-            "_aiScore": 96,
-            "_aiTags": [
-              "闭源",
-              "多模态",
-              "超长上下文"
-            ]
-          },
-          {
-            "name": "Grok 4.6",
-            "url": "https://x.ai",
-            "description": "马斯克旗下，实时信息与社交趋势理解强，幽默风格独特，Grok 5 尚未发布",
-            "_aiCompany": "xAI (美国)",
-            "_aiScore": 91,
-            "_aiTags": [
-              "闭源",
-              "实时搜索",
-              "X生态"
-            ]
-          },
-          {
-            "name": "GLM-5.3",
-            "url": "https://www.zhipuai.cn",
-            "description": "智谱最新旗舰，当前最强开源权重之一，中文推理与 Agent 能力领先",
-            "_aiCompany": "智谱AI Zhipu (中国)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "部分开源",
-              "中文推理",
-              "Agent能力"
-            ]
-          },
-          {
-            "name": "Mistral 系列",
-            "url": "https://mistral.ai",
-            "description": "欧洲AI代表，高效推理，代码模型Devstral突出，Apache 2.0开源",
-            "_aiCompany": "Mistral AI (法国)",
-            "_aiScore": 87,
-            "_aiTags": [
-              "开源",
-              "高效推理",
-              "欧洲"
-            ]
-          },
-          {
-            "name": "混元 Hy3",
-            "url": "https://hunyuan.tencent.com",
-            "description": "MoE架构2950亿参数，登顶OpenRouter全球调用量榜，微信生态深度打通",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "闭源",
-              "MoE架构",
-              "社交生态"
-            ]
-          },
-          {
-            "name": "DeepSeek V4",
-            "url": "https://www.deepseek.com",
-            "description": "DeepSeek 最新一代，代码榜登顶，开源高性价比，开发者社区活跃",
-            "_aiCompany": "深度求索 DeepSeek (中国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "开源",
-              "代码强",
-              "高性价比"
-            ]
-          },
-          {
-            "name": "星火 X2",
-            "url": "https://xinghuo.xfyun.cn",
-            "description": "语音技术积淀深厚，教育医疗行业落地多，多模态交互成熟",
-            "_aiCompany": "科大讯飞 iFlytek (中国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "闭源",
-              "语音AI",
-              "教育医疗"
-            ]
-          },
-          {
-            "name": "Command R+",
-            "url": "https://cohere.com",
-            "description": "企业级RAG专长，检索增强生成领先，适合企业知识库场景",
-            "_aiCompany": "Cohere (加拿大)",
-            "_aiScore": 83,
-            "_aiTags": [
-              "闭源",
-              "RAG专长",
-              "企业级"
-            ]
-          },
-          {
-            "name": "Gemma 4",
-            "url": "https://ai.google.dev/gemma",
-            "description": "Google 2026-04 最新开源模型，Apache 2.0，多模态，端侧部署友好",
-            "_aiCompany": "Google (美国)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "开源",
-              "轻量高效",
-              "Google技术"
-            ]
-          },
-          {
-            "name": "Phi-4",
-            "url": "https://azure.microsoft.com",
-            "description": "微软小模型天花板，参数小能力强，边缘设备部署首选",
-            "_aiCompany": "Microsoft (美国)",
-            "_aiScore": 81,
-            "_aiTags": [
-              "开源",
-              "小模型",
-              "边缘部署"
-            ]
-          },
-          {
-            "name": "MiniMax 海螺",
-            "url": "https://www.minimaxi.com",
-            "description": "品牌统一为 MiniMax，视频能力突出",
-            "_aiCompany": "MiniMax (中国)",
-            "_aiScore": 81,
-            "_aiTags": [
-              "闭源",
-              "多模态",
-              "音视频"
-            ]
-          },
-          {
-            "name": "阶跃星辰 Step-2",
-            "url": "https://www.stepfun.com",
-            "description": "多模态生成质量高，角色扮演类产品经验丰富，技术迭代快",
-            "_aiCompany": "阶跃星辰 StepFun (中国)",
-            "_aiScore": 80,
-            "_aiTags": [
-              "闭源",
-              "多模态",
-              "角色扮演"
-            ]
-          },
-          {
-            "name": "百川 Baichuan 4",
-            "url": "https://www.baichuan-ai.com",
-            "description": "王小川创立，中文理解扎实，开源闭源双线布局，行业落地广",
-            "_aiCompany": "百川智能 Baichuan (中国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "部分开源",
-              "中文理解",
-              "行业落地"
-            ]
-          },
-          {
-            "name": "日日新 SenseNova",
-            "url": "https://platform.sensenova.cn",
-            "description": "计算机视觉出身，多模态理解强，企业级服务完善",
-            "_aiCompany": "商汤科技 SenseTime (中国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "闭源",
-              "视觉AI",
-              "企业级"
-            ]
-          },
-          {
-            "name": "Midjourney V8.2",
-            "url": "https://www.midjourney.com",
-            "description": "AI 绘画艺术标杆，光影构图顶级，2026-07 默认版，个性化与美学升级",
-            "_aiCompany": "Midjourney Inc. (美国)",
-            "_aiScore": 88,
-            "_aiTags": [
-              "图像生成",
-              "艺术级",
-              "云端订阅"
-            ]
-          },
-          {
-            "name": "FLUX 2 Pro",
-            "url": "https://blackforestlabs.ai",
-            "description": "Stable Diffusion原班人马打造，开源图像生成新王，4MP分辨率，写实人像突出",
-            "_aiCompany": "Black Forest Labs (德国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "图像生成",
-              "开源",
-              "开发者友好"
-            ]
-          },
-          {
-            "name": "Runway Gen-4.5",
-            "url": "https://runwayml.com",
-            "description": "电影级AI视频生成，摄像机运动控制专业，角色一致性强，影视级工具链",
-            "_aiCompany": "Runway ML (美国)",
-            "_aiScore": 83,
-            "_aiTags": [
-              "视频生成",
-              "电影级",
-              "专业工具"
-            ]
-          },
-          {
-            "name": "Suno V5",
-            "url": "https://suno.com",
-            "description": "AI 音乐生成市场第一，2026-09 发布 V5，录音室级音质，完整歌曲含人声",
-            "_aiCompany": "Suno Inc. (美国)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "音乐生成",
-              "人声演唱",
-              "市场第一"
-            ]
-          },
-          {
-            "name": "Stable Diffusion 3",
-            "url": "https://stability.ai",
-            "description": "开源图像生成鼻祖，完全本地部署可控性强，自定义模型LoRA生态最丰富",
-            "_aiCompany": "Stability AI (英国)",
-            "_aiScore": 80,
-            "_aiTags": [
-              "图像生成",
-              "开源",
-              "本地部署"
-            ]
-          },
-          {
-            "name": "Pika 2.2",
-            "url": "https://pika.art",
-            "description": "短视频AI生成神器，社交内容创作首选，特效丰富上手快，性价比高",
-            "_aiCompany": "Pika Labs (美国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "视频生成",
-              "短视频",
-              "创作者工具"
-            ]
-          },
-          {
-            "name": "Udio",
-            "url": "https://www.udio.com",
-            "description": "高保真AI音乐生成，器乐音质突出，48kHz立体声输出，专业音乐制作人首选",
-            "_aiCompany": "Udio (美国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "音乐生成",
-              "高保真",
-              "专业级"
-            ]
-          },
-          {
-            "name": "通义万相 Wan 3.0",
-            "url": "https://tongyi.aliyun.com/wan",
-            "description": "阿里视频生成旗舰，原生 30 秒视频，四模态参考，图声文全要素",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "图像生成",
-              "多模态",
-              "阿里系"
-            ]
-          },
-          {
-            "name": "文心一格",
-            "url": "https://yige.baidu.com",
-            "description": "已并入文心 App，独立入口停用",
-            "_aiCompany": "百度 Baidu (中国)",
-            "_aiScore": 75,
-            "_aiTags": [
-              "图像生成",
-              "百度系",
-              "已整合"
-            ]
-          },
-          {
-            "name": "DeepSeek-V3",
-            "url": "https://github.com/deepseek-ai/DeepSeek-V3",
-            "description": "深度求索开源大语言模型"
-          },
-          {
-            "name": "Llama 3.1",
-            "url": "https://github.com/meta-llama/llama3",
-            "description": "Meta 开源大语言模型"
-          },
-          {
-            "name": "Mistral-7B",
-            "url": "https://github.com/mistralai",
-            "description": "欧洲 Mistral 开源 7B 模型"
-          },
-          {
-            "name": "Gemma 2",
-            "url": "https://github.com/google/gemma.cpp",
-            "description": "谷歌开源轻量大模型"
-          }
-        ]
-      },
-      {
-        "name": "AI Agent",
-        "enName": "AI Agent",
-        "links": [
-          {
-            "name": "扣子 Coze",
-            "url": "https://www.coze.cn",
-            "description": "零代码搭 Agent；企业版将下线，个人版仍可用",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 95,
-            "_aiTags": [
-              "低代码",
-              "插件生态",
-              "C端"
-            ]
-          },
-          {
-            "name": "Cursor Agent",
-            "url": "https://cursor.sh",
-            "description": "AI代码编辑器Agent，全项目理解与重构，开发者首选编程智能体",
-            "_aiCompany": "Anysphere (美国)",
-            "_aiScore": 92,
-            "_aiTags": [
-              "编程Agent",
-              "代码重构",
-              "IDE"
-            ]
-          },
-          {
-            "name": "Microsoft Copilot Studio",
-            "url": "https://www.microsoft.com/copilot",
-            "description": "企业级Agent构建平台，深度集成Office 365生态，企业首选",
-            "_aiCompany": "Microsoft (美国)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "企业级",
-              "Office集成",
-              "低代码"
-            ]
-          },
-          {
-            "name": "通义灵码 / Qoder",
-            "url": "https://tongyi.aliyun.com/lingma",
-            "description": "专注编程Agent，代码生成解释优化，IDE插件日活超200万",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 87,
-            "_aiTags": [
-              "编程Agent",
-              "代码补全",
-              "IDE插件"
-            ]
-          },
-          {
-            "name": "Zapier Central",
-            "url": "https://zapier.com/central",
-            "description": "工作流自动化Agent，连接5000+应用，企业级自动化首选",
-            "_aiCompany": "Zapier (美国)",
-            "_aiScore": 85,
-            "_aiTags": [
-              "工作流",
-              "SaaS集成",
-              "企业级"
-            ]
-          },
-          {
-            "name": "TRAE",
-            "url": "https://trae.ai",
-            "description": "AI研发工具IDE，对标Claude Code完整矩阵，字节内部全量使用",
-            "_aiCompany": "字节跳动 ByteDance (中国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "编程IDE",
-              "研发工具",
-              "字节系"
-            ]
-          },
-          {
-            "name": "WorkBuddy / CodeBuddy",
-            "url": "https://workbuddy.qq.com",
-            "description": "腾讯AI工作台，办公+编程双Agent，混元Hy3驱动，文件交付能力强",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "办公Agent",
-              "编程Agent",
-              "腾讯系"
-            ]
-          },
-          {
-            "name": "QClaw / ClawPro",
-            "url": "https://qclaw.qq.com",
-            "description": "⚠️ 12月24日停运，可迁 WorkBuddy",
-            "_aiCompany": "腾讯 Tencent (中国)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "本地助手",
-              "微信直连",
-              "效率工具"
-            ]
-          },
-          {
-            "name": "Relevance AI Agents",
-            "url": "https://relevanceai.com/agents",
-            "description": "无代码开发环境，轻松实现智能体团队任务自动化",
-            "_aiCompany": "Relevance AI (澳大利亚)",
-            "_aiScore": 82,
-            "_aiTags": [
-              "无代码",
-              "团队协作",
-              "自动化"
-            ]
-          },
-          {
-            "name": "Salesforce Agent Builder",
-            "url": "https://www.salesforce.com",
-            "description": "CRM场景Agent，低代码构建，销售客服场景深度优化",
-            "_aiCompany": "Salesforce (美国)",
-            "_aiScore": 81,
-            "_aiTags": [
-              "CRM",
-              "低代码",
-              "企业级"
-            ]
-          },
-          {
-            "name": "Voiceflow",
-            "url": "https://www.voiceflow.com",
-            "description": "对话式Agent设计平台，客服机器人首选，团队协作功能强",
-            "_aiCompany": "Voiceflow (加拿大)",
-            "_aiScore": 80,
-            "_aiTags": [
-              "对话设计",
-              "客服机器人",
-              "协作"
-            ]
-          },
-          {
-            "name": "蚂蚁数科 Agentar",
-            "url": "https://www.antgroup.com",
-            "description": "全栈式智能体开发平台，贯通算力调度数据治理模型训推全链路",
-            "_aiCompany": "蚂蚁集团 Ant Group (中国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "全栈平台",
-              "企业级",
-              "金融"
-            ]
-          },
-          {
-            "name": "文心千帆智能体平台",
-            "url": "https://qianfan.cloud.baidu.com",
-            "description": "百度企业级Agent开发平台，30万+企业客户，行业模型丰富",
-            "_aiCompany": "百度 Baidu (中国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "企业级",
-              "百度系",
-              "行业模型"
-            ]
-          },
-          {
-            "name": "Betteryeah",
-            "url": "https://www.betteryeah.com",
-            "description": "零门槛Agent平台，Agent Store应用商店模式，上手极快",
-            "_aiCompany": "前阿里团队 (中国)",
-            "_aiScore": 78,
-            "_aiTags": [
-              "零门槛",
-              "应用商店",
-              "C端"
-            ]
-          },
-          {
-            "name": "Wegic",
-            "url": "https://js.design",
-            "description": "对话式网页设计开发Agent，自然语言描述需求直接生成网页",
-            "_aiCompany": "即时设计 (中国)",
-            "_aiScore": 77,
-            "_aiTags": [
-              "网页设计",
-              "低代码",
-              "设计工具"
-            ]
-          },
-          {
-            "name": "MindStudio",
-            "url": "https://www.mindstudio.ai",
-            "description": "无代码AI Agent搭建平台，200+模型与千级集成，企业与高校客户广泛",
-            "_aiCompany": "MindStudio (美国)",
-            "_aiScore": 76,
-            "_aiTags": [
-              "无代码",
-              "Agent搭建",
-              "企业级"
-            ]
-          },
-          {
-            "name": "百炼平台",
-            "url": "https://bailian.aliyun.com",
-            "description": "阿里云企业级Agent开发平台，一键部署Serverless推理，开发者友好",
-            "_aiCompany": "阿里巴巴 Alibaba (中国)",
-            "_aiScore": 80,
-            "_aiTags": [
-              "企业级",
-              "云原生",
-              "阿里系"
-            ]
-          },
-          {
-            "name": "Devin Desktop",
-            "url": "https://devin.ai",
-            "description": "全球首个自主AI软件工程师，独立完成PR与代码任务，云沙箱运行；Cognition 2025年收购Windsurf剩余资产",
-            "_aiCompany": "Cognition AI (美国)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "自主编程",
-              "AI工程师",
-              "云端运行"
-            ]
-          },
-          {
-            "name": "GitHub Copilot",
-            "url": "https://github.com/copilot",
-            "description": "代码补全市场第一，VS Code原生集成，企业用户量最大，生态最完善",
-            "_aiCompany": "GitHub / Microsoft (美国)",
-            "_aiScore": 89,
-            "_aiTags": [
-              "代码补全",
-              "IDE集成",
-              "微软生态"
-            ]
-          },
-          {
-            "name": "Gemini Code Assist",
-            "url": "https://cloud.google.com/products/gemini/code-assist",
-            "description": "Google官方编程助手，GCP深度集成，支持VS Code/JetBrains双平台",
-            "_aiCompany": "Google (美国)",
-            "_aiScore": 83,
-            "_aiTags": [
-              "编程助手",
-              "Google云",
-              "IDE插件"
-            ]
-          },
-          {
-            "name": "Cline",
-            "url": "https://github.com/cline/cline",
-            "description": "VS Code最强开源Agent插件，支持多模型，文件编辑终端操作全自动化",
-            "_aiCompany": "开源社区 (美国)",
-            "_aiScore": 79,
-            "_aiTags": [
-              "开源",
-              "VS Code",
-              "自主编程"
-            ]
-          },
-          {
-            "name": "Aider",
-            "url": "https://aider.chat",
-            "description": "命令行编程Agent，Apache 2.0开源，Git集成好，支持本地大模型",
-            "_aiCompany": "Aider (美国)",
-            "_aiScore": 77,
-            "_aiTags": [
-              "开源",
-              "CLI",
-              "本地部署"
-            ]
-          },
-          {
-            "name": "Continue",
-            "url": "https://www.continue.dev",
-            "description": "开源VS Code插件，BYO模型完全免费，支持所有主流大模型",
-            "_aiCompany": "Continue Dev (美国)",
-            "_aiScore": 76,
-            "_aiTags": [
-              "开源",
-              "VS Code",
-              "免费"
-            ]
-          },
-          {
-            "name": "Manus",
-            "url": "https://manus.im",
-            "description": "通用型AI Agent，自主完成研究/建站/做PPT/游戏等多步任务并交付完整成果，2.0已发布",
-            "_aiCompany": "Butterfly Effect (新加坡)",
-            "_aiScore": 90,
-            "_aiTags": [
-              "通用Agent",
-              "自主任务",
-              "云端运行"
-            ]
-          },
-          {
-            "name": "Lovable",
-            "url": "https://lovable.dev",
-            "description": "瑞典氛围编程平台，自然语言生成完整全栈应用，8个月ARR破1亿美元的AI独角兽",
-            "_aiCompany": "Lovable (瑞典)",
-            "_aiScore": 88,
-            "_aiTags": [
-              "应用构建",
-              "氛围编程",
-              "全栈生成"
-            ]
-          },
-          {
-            "name": "Genspark",
-            "url": "https://www.genspark.ai",
-            "description": "一站式AI工作空间Super Agent，自动完成研究/文档/表格/幻灯片，与微软战略合作",
-            "_aiCompany": "MainFunc (美国)",
-            "_aiScore": 84,
-            "_aiTags": [
-              "AI工作空间",
-              "Super Agent",
-              "自动化"
-            ]
-          },
-          {
-            "name": "AutoGPT",
-            "url": "https://github.com/Significant-Gravitas/AutoGPT",
-            "description": "自主任务执行 AI 智能体"
-          },
-          {
-            "name": "CrewAI",
-            "url": "https://github.com/crewAIInc/crewAI",
-            "description": "多智能体协作编排框架"
-          },
-          {
-            "name": "AutoGen",
-            "url": "https://github.com/microsoft/autogen",
-            "description": "微软开源多智能体框架"
-          },
-          {
-            "name": "LangGraph",
-            "url": "https://github.com/langchain-ai/langgraph",
-            "description": "基于图的 LLM 智能体编排"
-          },
-          {
-            "name": "MetaGPT",
-            "url": "https://github.com/FoundationAgents/MetaGPT",
-            "description": "多角色协作软件智能体"
-          },
-          {
-            "name": "OpenHands",
-            "url": "https://github.com/OpenHands/OpenHands",
-            "description": "开源 AI 软件开发智能体"
-          }
-        ]
-      }
-    ]
-  },
+  
   {
     "name": "AI 域名排行",
     "icon": "🤖",
@@ -33276,6 +33437,151 @@ window.KISSTR_DATA_REST = [
             "name": "Inkscape",
             "url": "https://inkscape.org",
             "description": "开源矢量图形编辑器"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Linux",
+    "icon": "🐧",
+    "color": "linear-gradient(135deg, #00b4db, #0083b0)",
+    "subcategories": [
+      {
+        "name": "游戏与兼容",
+        "enName": "Games & Compatibility",
+        "links": [
+          {
+            "name": "ProtonDB",
+            "url": "https://www.protondb.com/",
+            "description": "Steam 游戏的 Proton 兼容等级与报告"
+          },
+          {
+            "name": "Are We Anti-Cheat Yet",
+            "url": "https://areweanticheatyet.com/",
+            "description": "反作弊游戏在 Linux 的支持状态"
+          },
+          {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/",
+            "description": "Linux 游戏新闻与免费游戏库"
+          },
+          {
+            "name": "Lutris",
+            "url": "https://lutris.com/",
+            "description": "社区安装脚本，非 Steam 游戏也能装"
+          },
+          {
+            "name": "PCGamingWiki",
+            "url": "https://www.pcgamingwiki.com/",
+            "description": "逐款记录 Linux 支持与修复方法"
+          },
+          {
+            "name": "Wine AppDB",
+            "url": "https://appdb.winehq.org/",
+            "description": "Wine 官方兼容评级，含生产力软件"
+          },
+          {
+            "name": "SteamDB",
+            "url": "https://steamdb.info/",
+            "description": "按标签筛 Linux 游戏，查原生构建"
+          },
+          {
+            "name": "MobyGames",
+            "url": "https://www.mobygames.com/",
+            "description": "游戏档案库，按 Linux 平台追溯"
+          },
+          {
+            "name": "Steam 商店筛选",
+            "url": "https://store.steampowered.com/",
+            "description": "商店内按 SteamOS + Linux 筛选"
+          }
+        ]
+      },
+      {
+        "name": "发行版目录",
+        "enName": "Distributions",
+        "links": [
+          {
+            "name": "DistroWatch",
+            "url": "https://distrowatch.com/",
+            "description": "上百个发行版目录与点击量榜"
+          },
+          {
+            "name": "DistroWatch 评分榜",
+            "url": "https://distrowatch.com/dwres.php?resource=ranking",
+            "description": "读者评分排行，与点击量不同"
+          },
+          {
+            "name": "Linux.org",
+            "url": "https://www.linux.org/",
+            "description": "论坛型社区，发行版讨论与新手引导"
+          },
+          {
+            "name": "LinuxPULSE",
+            "url": "http://www.linuxpulse.net/",
+            "description": "三套来源的 Linux 占比对照表"
+          },
+          {
+            "name": "GamingOnLinux 发行版细分",
+            "url": "https://www.gamingonlinux.com/",
+            "description": "Steam 调查里的发行版分布"
+          }
+        ]
+      },
+      {
+        "name": "软件与应用",
+        "enName": "Apps & Packages",
+        "links": [
+          {
+            "name": "Flathub",
+            "url": "https://flathub.org/",
+            "description": "Flatpak 官方商店，跨发行版装应用"
+          },
+          {
+            "name": "Snapcraft",
+            "url": "https://snapcraft.io/",
+            "description": "Snap 应用商店，服务器工具齐全"
+          },
+          {
+            "name": "AppImageHub",
+            "url": "https://appimage.github.io/",
+            "description": "AppImage 单文件应用目录"
+          },
+          {
+            "name": "LinuxLinks",
+            "url": "https://www.linuxlinks.com/",
+            "description": "老牌软件目录，分类附简短评述"
+          },
+          {
+            "name": "KDE 应用目录",
+            "url": "https://apps.kde.org/",
+            "description": "KDE 官方应用库"
+          },
+          {
+            "name": "GNOME 应用目录",
+            "url": "https://apps.gnome.org/",
+            "description": "GNOME 官方应用库，设计规范严"
+          },
+          {
+            "name": "Repology",
+            "url": "https://repology.org/",
+            "description": "跨发行版查包版本与打包状态"
+          },
+          {
+            "name": "pkgs.org",
+            "url": "https://pkgs.org/",
+            "description": "按发行版、架构搜具体软件包"
+          },
+          {
+            "name": "AlternativeTo",
+            "url": "https://alternativeto.net/",
+            "description": "按 Linux 平台找软件替代品"
+          },
+          {
+            "name": "Arch Wiki",
+            "url": "https://wiki.archlinux.org/",
+            "description": "Linux 配置问题的事实参考"
           }
         ]
       }
