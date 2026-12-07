@@ -4094,7 +4094,32 @@ window.KISSTR_DATA_REST = [
           }
         ]
       },
-{
+      {
+        "name": "综合榜单",
+        "links": [
+          {
+            "name": "新榜",
+            "url": "https://www.newrank.cn/",
+            "description": "全平台榜单与账号指数"
+          },
+          {
+            "name": "MCNDATA",
+            "url": "https://www.mcndata.cn/",
+            "description": "短视频综合榜与带货榜"
+          },
+          {
+            "name": "克劳锐 TopKlout",
+            "url": "https://www.topklout.com/",
+            "description": "达人商业价值评估"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "AI 榜单",
+    "subcategories": [
+      {
         "name": "AI应用",
         "enName": "AI Apps",
         "links": [
@@ -5183,6 +5208,561 @@ window.KISSTR_DATA_REST = [
             "name": "OpenHands",
             "url": "https://github.com/OpenHands/OpenHands",
             "description": "开源 AI 软件开发智能体"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "逆向工程",
+    "subcategories": [
+      {
+        "name": "AI 逆向 Agent",
+        "links": [
+          {
+            "name": "REA",
+            "url": "https://github.com/morluto/rea",
+            "description": "把 Ghidra/IDA 封装成 MCP 动词的逆向 Agent，强制证据分级"
+          },
+          {
+            "name": "GhidraMCP",
+            "url": "https://github.com/LaurieWired/GhidraMCP",
+            "description": "免费开源的 Ghidra MCP 服务，原生二进制分析首选"
+          },
+          {
+            "name": "IDA Pro MCP",
+            "url": "https://github.com/mrexodia/ida-pro-mcp",
+            "description": "Hex-Rays 生态的 IDA MCP，深度集成官方反编译器"
+          },
+          {
+            "name": "radare2 MCP",
+            "url": "https://github.com/radareorg/radare2-mcp",
+            "description": "radare2 官方 MCP 服务，轻量、终端优先"
+          },
+          {
+            "name": "LLM4Decompile",
+            "url": "https://github.com/albertan017/LLM4Decompile",
+            "description": "用 LLM 做二进制到源码的反编译框架"
+          },
+          {
+            "name": "Glaurung",
+            "url": "https://glaurung.dev/",
+            "description": "Rust 分析核心加 Python API 的逆向框架，DecBench 上领先传统反编译器"
+          },
+          {
+            "name": "Decaf",
+            "url": "https://github.com/AlexShypula/decaf",
+            "description": "用编译器反馈和搜索提升 LLM 反编译正确率的研究项目"
+          },
+          {
+            "name": "Enigma",
+            "url": "https://github.com/bunnybuzz/enigma",
+            "description": "面向 AI Agent 的原生 C++ 逆向引擎，反汇编、反编译、控制流分析一体"
+          },
+          {
+            "name": "kernagent",
+            "url": "https://github.com/Karib0u/kernagent",
+            "description": "无头运行的确定性逆向 Agent，可容器化批量分析样本"
+          }
+        ]
+      },
+      {
+        "name": "静态分析",
+        "links": [
+          {
+            "name": "IDA Pro",
+            "url": "https://hex-rays.com/ida-pro",
+            "description": "三十年的行业标准反汇编与反编译工具"
+          },
+          {
+            "name": "Ghidra",
+            "url": "https://ghidra-sre.org",
+            "description": "NSA 开源的逆向套件，支持多架构反编译"
+          },
+          {
+            "name": "Binary Ninja",
+            "url": "https://binary.ninja",
+            "description": "面向自动化和脚本分析的现代逆向平台"
+          },
+          {
+            "name": "JADX",
+            "url": "https://github.com/skylot/jadx",
+            "description": "把 Android DEX 反编译回 Java 源码"
+          },
+          {
+            "name": "Binwalk",
+            "url": "https://github.com/ReFirmLabs/binwalk",
+            "description": "固件识别与提取工具"
+          },
+          {
+            "name": "OllyDbg",
+            "url": "http://www.ollydbg.de/",
+            "description": "Windows 平台的经典汇编级调试器，插件生态庞大"
+          },
+          {
+            "name": "FACT",
+            "url": "https://github.com/fkie-cad/FACT_core",
+            "description": "固件分析与比较平台，静态、动态与插件化流水线"
+          }
+        ]
+      },
+      {
+        "name": "动态调试与自动化",
+        "links": [
+          {
+            "name": "x64dbg",
+            "url": "https://x64dbg.com",
+            "description": "Windows 平台的开源调试器"
+          },
+          {
+            "name": "WinDbg",
+            "url": "https://learn.microsoft.com/windows-hardware/drivers/debugger/",
+            "description": "微软官方内核级调试器"
+          },
+          {
+            "name": "Frida",
+            "url": "https://frida.re",
+            "description": "运行时动态插桩，脱壳与 Hook 常用"
+          },
+          {
+            "name": "angr",
+            "url": "https://angr.io",
+            "description": "基于 Python 的符号执行与二进制分析框架"
+          }
+        ]
+      },
+      {
+        "name": "逆向成品",
+        "links": [
+          {
+            "name": "DevilutionX",
+            "url": "https://github.com/diasurgical/devilutionX",
+            "description": "暗黑破坏神初代的 C++ 逆向重制"
+          },
+          {
+            "name": "OpenRCT2",
+            "url": "https://openrct2.io",
+            "description": "过山车大亨 2 的开源引擎重制"
+          },
+          {
+            "name": "OpenMW",
+            "url": "https://openmw.org",
+            "description": "用新引擎重写《晨风》，跨平台运行"
+          },
+          {
+            "name": "Ship of Harkinian",
+            "url": "https://github.com/HarbourMasters/Shipwright",
+            "description": "时之笛的匹配反编译 PC 移植"
+          },
+          {
+            "name": "OpenRA",
+            "url": "https://www.openra.net",
+            "description": "红警与命令与征服系列的开源重制"
+          },
+          {
+            "name": "isle-portable",
+            "url": "https://github.com/isledecomp/isle-portable",
+            "description": "乐高岛逆向为 C++ 的原生移植"
+          },
+          {
+            "name": "Wine",
+            "url": "https://www.winehq.org",
+            "description": "重新实现 Windows API，在类 Unix 系统跑 Windows 程序"
+          },
+          {
+            "name": "Proton",
+            "url": "https://github.com/ValveSoftware/Proton",
+            "description": "Valve 基于 Wine 的兼容层，Steam Deck 基石"
+          },
+          {
+            "name": "ReactOS",
+            "url": "https://reactos.org",
+            "description": "净室重实现 Windows NT 兼容的开源系统"
+          },
+          {
+            "name": "Samba",
+            "url": "https://www.samba.org",
+            "description": "逆向 SMB 协议实现的跨平台文件共享"
+          },
+          {
+            "name": "CorsixTH",
+            "url": "https://github.com/CorsixTH/CorsixTH",
+            "description": "《主题医院》引擎的开源重实现"
+          },
+          {
+            "name": "OpenXcom",
+            "url": "https://github.com/OpenXcom/OpenXcom",
+            "description": "《X-COM》初代与深海恐惧的开源克隆"
+          },
+          {
+            "name": "ScummVM",
+            "url": "https://www.scummvm.org/",
+            "description": "重写 325 款以上冒险游戏的可执行文件，跨平台运行"
+          },
+          {
+            "name": "PhotoCraft",
+            "url": "https://github.com/storytold/photocraft",
+            "description": "纯 Rust 净室重写 Photoshop，支持原生与浏览器"
+          }
+        ]
+      },
+      {
+        "name": "目录与索引",
+        "links": [
+          {
+            "name": "PlayPorted",
+            "url": "https://playported.com",
+            "description": "收录 2500+ 游戏反编译与移植项目的目录"
+          },
+          {
+            "name": "Awesome Decomp Games",
+            "url": "https://submitgame.github.io/awesome-decomp-games/",
+            "description": "自动更新的游戏反编译项目索引，含评分与浏览器试玩"
+          },
+          {
+            "name": "The Gaming Emporium",
+            "url": "https://thegamingemporium.com/categories/decompilations-recompilations/",
+            "description": "策展游戏反编译、重编译、PC 移植、MOD 与粉丝游戏"
+          },
+          {
+            "name": "awesome-game-decompilations",
+            "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+            "description": "按 20 个主机分类整理 480+ 反编译与重编译项目"
+          },
+          {
+            "name": "Game-Decompilations",
+            "url": "https://github.com/SamidyFR/Game-Decompilations",
+            "description": "持续更新的巨型列表，按字母序收录各平台项目"
+          },
+          {
+            "name": "Remade.wiki",
+            "url": "https://remade.wiki/",
+            "description": "社区维护的软件重实现目录，可按被替代软件、类别、平台浏览"
+          },
+          {
+            "name": "Clone-Wars",
+            "url": "https://github.com/GorvGoyl/Clone-Wars",
+            "description": "100+ 流行网站与应用的开源克隆，附演示与技术栈"
+          },
+          {
+            "name": "OpenDeviceDB",
+            "url": "https://opendevicedb.org/",
+            "description": "已逆向固件与协议的设备目录，覆盖路由器、手机、键盘等"
+          },
+          {
+            "name": "Awesome-REA",
+            "url": "https://github.com/reacher-z/Awesome-REA",
+            "description": "双语逆向资源目录，按网站、游戏、应用、二进制、固件分类"
+          },
+          {
+            "name": "awesome-reverse-engineered",
+            "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
+            "description": "号称 17000+ 个逆向构建的开源项目，每晚刷新"
+          },
+          {
+            "name": "Awesome REA",
+            "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything",
+            "description": "AI 逆向案例索引，核对每个项目是否真的用了 REA"
+          },
+          {
+            "name": "ArtCraft Suite",
+            "url": "https://artcraftsuite.org/",
+            "description": "用 Rust 净室重写 Adobe 与 Office 的 Crafting Apps 合集入口"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "历史档案",
+    "subcategories": [
+      {
+        "name": "空难 · 官方与综合",
+        "links": [
+          {
+            "name": "NTSB",
+            "url": "https://www.ntsb.gov/",
+            "description": "美国国家运输安全委员会，1962 年至今民航事故调查与报告"
+          },
+          {
+            "name": "NTSB CAROL",
+            "url": "https://carol.ntsb.gov/",
+            "description": "调查案卷与安全建议的在线检索系统"
+          },
+          {
+            "name": "FAA 事故与事件数据",
+            "url": "https://www.faa.gov/data_research/accident_incident",
+            "description": "1978 年以来事件记录，与 NTSB 事故数据互补"
+          },
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://asn.flightsafety.org/",
+            "description": "全球空难数据库，主库 23000+ 条，最早可追到 1919 年"
+          },
+          {
+            "name": "B3A",
+            "url": "https://www.baaa-acro.com/",
+            "description": "1918 年以来 22000+ 条客机、军机与公务机事故档案"
+          },
+          {
+            "name": "planecrashinfo",
+            "url": "https://planecrashinfo.com/",
+            "description": "按死亡人数排序的百大空难清单"
+          },
+          {
+            "name": "ROSAP",
+            "url": "https://rosap.ntl.bts.gov/",
+            "description": "美国交通部数字库，含 1934-1965 年事故报告"
+          },
+          {
+            "name": "AirDisaster",
+            "url": "https://www.airdisaster.com/",
+            "description": "老牌航空事故档案与图片资料"
+          },
+          {
+            "name": "The Aviation Herald",
+            "url": "https://avherald.com/",
+            "description": "实时航空事故与事件报道，更新快于官方报告"
+          },
+          {
+            "name": "SKYbrary",
+            "url": "https://skybrary.aero/",
+            "description": "Eurocontrol 与 ICAO 合作的安全知识库，按事故类型整理"
+          },
+          {
+            "name": "Flight Safety Foundation",
+            "url": "https://flightsafety.org/",
+            "description": "飞行安全基金会的调查报告与安全数据库"
+          }
+        ]
+      },
+      {
+        "name": "空难 · 数据与回放",
+        "links": [
+          {
+            "name": "MU5735 模拟回放",
+            "url": "https://github.com/colorcard/MU5735-Simulation-Replay",
+            "description": "基于 ADS-B 与飞行数据的模拟回放项目"
+          },
+          {
+            "name": "Zenodo 研究数据",
+            "url": "https://zenodo.org/",
+            "description": "多国调查数据合并的空难语料库与结构化数据集入口"
+          },
+          {
+            "name": "NTSB FOIA 资料整理",
+            "url": "https://adminlby.github.io/NTSB_FOIA_MU5735/",
+            "description": "NTSB FOIA 公开资料的镜像、索引与中文说明"
+          }
+        ]
+      },
+      {
+        "name": "海难 · 全球综合",
+        "links": [
+          {
+            "name": "Wrecksite",
+            "url": "https://www.wrecksite.eu/",
+            "description": "约 20.6 万条沉船记录、17.6 万个定位和 7.3 万张图像"
+          },
+          {
+            "name": "Northern Shipwrecks Database",
+            "url": "https://www.northernmaritimeresearch.com/",
+            "description": "18.3 万条全球沉船，时间跨度 1492-1999 年"
+          },
+          {
+            "name": "EMODnet",
+            "url": "https://emodnet.ec.europa.eu/",
+            "description": "欧盟海洋数据平台，含 UKHO 9.4 万条全球沉船数据"
+          },
+          {
+            "name": "Uboat.net",
+            "url": "https://uboat.net/",
+            "description": "一战二战德国 U 型潜艇及其击沉船只数据库"
+          },
+          {
+            "name": "Oxford Shipwrecks Database",
+            "url": "https://oxrep.classics.ox.ac.uk/databases/shipwrecks_database/",
+            "description": "牛津罗马经济项目的地中海沉船数据库，1784 条记录"
+          }
+        ]
+      },
+      {
+        "name": "海难 · 官方与区域",
+        "links": [
+          {
+            "name": "IMO GISIS",
+            "url": "https://gisis.imo.org/",
+            "description": "国际海事组织海难事故模块，成员国填报的官方资料"
+          },
+          {
+            "name": "NOAA 沉船与障碍物",
+            "url": "https://encdirect.noaa.gov/arcgis/rest/services/public_wrecks/Wrecks_And_Obstructions/MapServer",
+            "description": "美国水域沉船与障碍物空间数据库"
+          },
+          {
+            "name": "UKHO",
+            "url": "https://www.gov.uk/government/organisations/uk-hydrographic-office",
+            "description": "英国航道测量局，多国沉船数据库的底层来源"
+          },
+          {
+            "name": "爱尔兰国家古迹局",
+            "url": "https://www.archaeology.ie/",
+            "description": "爱尔兰沉船清单 WIID 与空间数据服务"
+          },
+          {
+            "name": "西澳博物馆沉船库",
+            "url": "https://museum.wa.gov.au/maritime-archaeology-db/",
+            "description": "1650+ 艘西澳水域沉船，含巴达维亚号"
+          },
+          {
+            "name": "Onroerend Erfgoed",
+            "url": "https://www.onroerenderfgoed.be/",
+            "description": "比利时文化遗产机构，含水域沉船档案"
+          },
+          {
+            "name": "UNESCO 水下文化遗产",
+            "url": "https://www.unesco.org/en/underwater-cultural-heritage",
+            "description": "联合国教科文组织水下文化遗产保护与档案入口"
+          },
+          {
+            "name": "chuk-mcp-maritime-archives",
+            "url": "https://github.com/chrishayuk/chuk-mcp-maritime-archives",
+            "description": "海事档案 MCP 服务，可跨 7 个沉船库检索 1497-1874 年记录"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "研究数据库",
+    "subcategories": [
+      {
+        "name": "灾难与冲突",
+        "links": [
+          {
+            "name": "EM-DAT",
+            "url": "https://www.emdat.be/",
+            "description": "灾害研究基石，按影响阈值收录大规模灾难"
+          },
+          {
+            "name": "DesInventar",
+            "url": "https://www.desinventar.net/",
+            "description": "不设阈值，记录地方性小规模损失"
+          },
+          {
+            "name": "加拿大灾难数据库",
+            "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/cndn-dsstr-dtbs/index-en.aspx",
+            "description": "1900 年以来 1000+ 起影响加拿大人的事件"
+          },
+          {
+            "name": "UCDP",
+            "url": "https://ucdp.uu.se/",
+            "description": "乌普萨拉冲突数据项目，1946 年至今的武装冲突与死亡人数"
+          }
+        ]
+      },
+      {
+        "name": "历史与人文",
+        "links": [
+          {
+            "name": "CBDB",
+            "url": "https://cbdb.fas.harvard.edu/",
+            "description": "中国历代人物传记资料库，支持空间与社会网络分析"
+          },
+          {
+            "name": "中研院档案",
+            "url": "https://archives.sinica.edu.tw/",
+            "description": "内阁大库档案，含明代文书与清代档案"
+          },
+          {
+            "name": "引得",
+            "url": "https://www.inindex.com/",
+            "description": "CBDB、历代文献、地名沿革、职官与机构五个数据库的检索平台"
+          },
+          {
+            "name": "龙泉司法档案博物馆",
+            "url": "https://lqsfda.lsfy.gov.cn/",
+            "description": "晚清民国基层司法档案，17000+ 卷宗、88 万页"
+          }
+        ]
+      },
+      {
+        "name": "科研数据仓储",
+        "links": [
+          {
+            "name": "Zenodo",
+            "url": "https://zenodo.org/",
+            "description": "CERN 支持的开放科研数据与代码仓储"
+          },
+          {
+            "name": "Dryad",
+            "url": "https://datadryad.org/",
+            "description": "专注可发现、可复用、可引用的科研数据"
+          },
+          {
+            "name": "Figshare",
+            "url": "https://figshare.com/",
+            "description": "多学科数据发布平台"
+          }
+        ]
+      },
+      {
+        "name": "网络文化与司法",
+        "links": [
+          {
+            "name": "Internet Archive",
+            "url": "https://archive.org/",
+            "description": "1996 年以来互联网信息保存，含 Wayback Machine"
+          },
+          {
+            "name": "LC Web Archiving",
+            "url": "https://www.loc.gov/programs/web-archiving/",
+            "description": "美国国会图书馆网络文化档案 WCWA"
+          },
+          {
+            "name": "Torture FOIA Database",
+            "url": "https://www.thetorturedatabase.org/",
+            "description": "10 万页 FOIA 取得的审讯与酷刑政策文件"
+          },
+          {
+            "name": "ICPSR / NACJD",
+            "url": "https://www.icpsr.umich.edu/",
+            "description": "3822 项研究、190 万变量的刑事司法数据档案"
+          }
+        ]
+      },
+      {
+        "name": "不平等测量",
+        "links": [
+          {
+            "name": "WID",
+            "url": "https://wid.world/",
+            "description": "1800-2024 年收入与财富分配序列"
+          },
+          {
+            "name": "WIID",
+            "url": "https://www.wider.unu.edu/project/world-income-inequality-database-wiid",
+            "description": "最全面的跨国收入不平等统计"
+          }
+        ]
+      },
+      {
+        "name": "社会调查",
+        "links": [
+          {
+            "name": "World Values Survey",
+            "url": "https://www.worldvaluessurvey.org/",
+            "description": "覆盖 100 多个国家的价值观与政治态度长期调查"
+          },
+          {
+            "name": "IPUMS",
+            "url": "https://www.ipums.org/",
+            "description": "明尼苏达大学的人口普查与调查微观数据平台"
+          },
+          {
+            "name": "Human Rights Studies",
+            "url": "https://www.amdigital.co.uk/",
+            "description": "Adam Matthew 的人权研究原始档案库，机构订阅"
           }
         ]
       }
@@ -10587,6 +11167,51 @@ window.KISSTR_DATA_REST = [
             "name": "数字汉字博物馆",
             "url": "http://www.hanzi.org/",
             "description": "运用数字技术展示汉字从甲骨文到现代简化字的演变全貌"
+          }
+        ]
+      },
+      {
+        "name": "博物馆与文化遗产",
+        "links": [
+          {
+            "name": "法国文化部",
+            "url": "https://www.culture.gouv.fr/",
+            "description": "49 国 360 家博物馆在线藏品目录聚合"
+          },
+          {
+            "name": "Wikidata",
+            "url": "https://www.wikidata.org/",
+            "description": "结构化博物馆元数据，含官网、在线目录与 API 端点字段"
+          },
+          {
+            "name": "Museums of the World",
+            "url": "https://www.degruyterbrill.com/",
+            "description": "De Gruyter Brill 出版，覆盖 202 国 55000+ 家博物馆"
+          },
+          {
+            "name": "ICOM",
+            "url": "https://icom.museum/",
+            "description": "国际博物馆协会，VLmp 虚拟图书馆的维护方"
+          },
+          {
+            "name": "UMAC",
+            "url": "https://umac.icom.museum/",
+            "description": "国际博物馆协会大学博物馆委员会，全球大学博物馆数据库"
+          },
+          {
+            "name": "Meta-Wiki",
+            "url": "https://meta.wikimedia.org/",
+            "description": "Wiki Loves Collective Memories 等协作表格的托管地"
+          },
+          {
+            "name": "Google Arts & Culture",
+            "url": "https://artsandculture.google.com/",
+            "description": "全球博物馆与美术馆的在线藏品与虚拟展览"
+          },
+          {
+            "name": "Europeana",
+            "url": "https://www.europeana.eu/",
+            "description": "欧盟文化遗产聚合平台，接入数千家博物馆与档案馆"
           }
         ]
       }
@@ -24955,7 +25580,6 @@ window.KISSTR_DATA_REST = [
       }
     ]
   },
-  
   {
     "name": "AI 域名排行",
     "icon": "🤖",
@@ -52112,6 +52736,16 @@ window.KISSTR_DATA_REST = [
             "name": "Shadowlands Haunted Index",
             "url": "https://www.theshadowlands.net/places/",
             "description": "历史悠久的美国及全球灵异地点目录"
+          },
+          {
+            "name": "Paranormal Map",
+            "url": "https://paranormalmap.com/",
+            "description": "按美国邮编浏览灵异报告，标注核实状态"
+          },
+          {
+            "name": "Haunts.us",
+            "url": "https://haunts.us/",
+            "description": "美国遭遇事件地图，可按州与现象类型筛选"
           }
         ]
       },
@@ -52149,6 +52783,11 @@ window.KISSTR_DATA_REST = [
             "name": "灵异地图（第十三层）",
             "url": "https://map.dishisanceng.com/#detail",
             "description": "中文传闻地点地图，侧重中国各地"
+          },
+          {
+            "name": "talkghost",
+            "url": "https://www.talkghost.com/",
+            "description": "中文都市传说与地方怪谈地图"
           }
         ]
       },
@@ -52502,6 +53141,21 @@ window.KISSTR_DATA_REST = [
             "name": "Disclosure Archives",
             "url": "https://disclosurearchives.com/",
             "description": "UFO 解密档案与文件汇编"
+          },
+          {
+            "name": "NUFORC",
+            "url": "https://nuforc.org/databank/",
+            "description": "最大的独立 UFO/UAP 目击报告库，可在线检索"
+          },
+          {
+            "name": "GEIPAN",
+            "url": "https://geipan.fr/",
+            "description": "法国航天局 UAP 调查档案，3200+ 案件可查"
+          },
+          {
+            "name": "MUFON",
+            "url": "https://mufon.com/",
+            "description": "美国 mutual UFO network，目击报告与案件档案"
           }
         ]
       },
@@ -52604,6 +53258,11 @@ window.KISSTR_DATA_REST = [
             "name": "Noeticmap",
             "url": "https://www.noeticmap.com/explore",
             "description": "异常意识体验与濒死体验第一人称叙述"
+          },
+          {
+            "name": "Spooky Valley",
+            "url": "https://spookyvalley.com/",
+            "description": "收录 373 起有文献记载的视觉显形案例"
           }
         ]
       },
@@ -52802,6 +53461,16 @@ window.KISSTR_DATA_REST = [
             "name": "Common Crawl",
             "url": "https://commoncrawl.org/",
             "description": "公开网页抓取数据项目"
+          },
+          {
+            "name": "The EERIE Files",
+            "url": "https://eeriefiles.com/",
+            "description": "按案例、人物、地点、研究分类的档案库"
+          },
+          {
+            "name": "Haunted Lineage",
+            "url": "https://hauntedlineage.com/",
+            "description": "灵异领域专用搜索引擎，支持逻辑运算符与原文检索"
           }
         ]
       },
@@ -55197,6 +55866,26 @@ window.KISSTR_DATA_REST = [
             "name": "Gartner",
             "url": "https://www.gartner.com/",
             "description": "全球企业技术市场、科技产业研究和行业趋势"
+          },
+          {
+            "name": "UNdata",
+            "url": "https://data.un.org/",
+            "description": "联合国系统各国官方统计数据聚合入口"
+          },
+          {
+            "name": "联合国统计司",
+            "url": "https://unstats.un.org/",
+            "description": "各国统计机构与国际统计系统目录"
+          },
+          {
+            "name": "World Bank DataBank",
+            "url": "https://databank.worldbank.org/",
+            "description": "世界发展指标，覆盖 296 个国家与地区"
+          },
+          {
+            "name": "JILPT 各国劳动统计机构目录",
+            "url": "https://www.jil.go.jp/foreign/link/index2.html",
+            "description": "日本劳动政策研究机构维护的各国劳动统计机构链接表"
           }
         ]
       },
@@ -55482,6 +56171,31 @@ window.KISSTR_DATA_REST = [
             "name": "Crossref",
             "url": "https://www.crossref.org/",
             "description": "全球学术出版元数据数据库"
+          },
+          {
+            "name": "dataportals-registry",
+            "url": "https://github.com/datenoio/dataportals-registry",
+            "description": "43614 个数据目录、覆盖 225 个国家与地区的注册表"
+          },
+          {
+            "name": "dataportals.org",
+            "url": "https://dataportals.org/",
+            "description": "OKFN 社区维护的全球开放数据门户目录"
+          },
+          {
+            "name": "datafromgov",
+            "url": "https://datafromgov.com/",
+            "description": "人工验证的国家级数据门户注册表，含 API 端点与限速"
+          },
+          {
+            "name": "EU Open Data Portal",
+            "url": "https://data.europa.eu/",
+            "description": "欧盟机构与成员国的开放数据统一入口"
+          },
+          {
+            "name": "Internet Archive",
+            "url": "https://archive.org/",
+            "description": "GWOW 政府网站存档项目的承载平台"
           }
         ]
       }

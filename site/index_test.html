@@ -5603,7 +5603,7 @@ try {
 // 为主页面标签页命名，便于子页面通过 window.open 跳转回来
 window.name = 'kisstr_home';
 
-// 首屏只拿「目录骨架 + 书籍」两小块，其余分类放到 data_rest.js 后台异步加载
+// 测试页：其余分类从独立副本 data_rest_test.js 加载，与正式页解耦
 var linksData = (function () {
   var toc = window.KISSTR_DATA_TOC || [];
   var books = window.KISSTR_DATA_BOOKS || [];
@@ -5623,7 +5623,7 @@ function loadRestData(onDone) {
   __restLoading = true;
   window.__restCallbacks = onDone ? [onDone] : [];
   var s = document.createElement('script');
-  s.src = 'assets/data_rest.js';
+  s.src = 'assets/data_rest_test.js';
   s.onload = function () {
     window.__KISSTR_REST_LOADED__ = true;
     __restLoading = false;
@@ -5644,7 +5644,7 @@ function loadRestData(onDone) {
   };
   s.onerror = function () {
     __restLoading = false;
-    console.warn('data_rest.js 加载失败');
+    console.warn('data_rest_test.js 加载失败');
     var cbs = window.__restCallbacks || [];
     window.__restCallbacks = [];
     cbs.forEach(function (cb) { try { cb(); } catch (e) {} });
