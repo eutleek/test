@@ -56,6 +56,16 @@ window.KISSTR_DATA_BOOKS = [
             "description": "⚠️ 官网直连受限，需使用其他方式访问"
           },
           {
+            "name": "Olib 电脑端",
+            "url": "https://www.11xy.cn/projects/olib-%E7%94%B5%E8%84%91%E7%AB%AF",
+            "description": "💻 开源免费图书客户端，Windows/macOS，搜书下载、格式转换、微信读书"
+          },
+          {
+            "name": "Olib 手机端",
+            "url": "https://www.11xy.cn/projects/olib-mobile",
+            "description": "📱 开源电子书客户端，多源搜书与离线阅读，AI 寻书、接微信读书"
+          },
+          {
             "name": "olib 安卓APP",
             "url": "https://www.bookbook.space/",
             "description": "📱 第三方直连安卓APP，支持Z站下载"
