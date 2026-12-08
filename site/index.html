@@ -5603,7 +5603,7 @@ try {
 // 为主页面标签页命名，便于子页面通过 window.open 跳转回来
 window.name = 'kisstr_home';
 
-// 首屏只拿「目录骨架 + 书籍」两小块，其余分类放到 data_rest.js 后台异步加载
+// 首屏只拿「目录骨架 + 书籍」两小块，其余分类按标签页拆成独立文件、按需加载
 var linksData = (function () {
   var toc = window.KISSTR_DATA_TOC || [];
   var books = window.KISSTR_DATA_BOOKS || [];
@@ -5617,40 +5617,55 @@ var linksData = (function () {
 var __pendingCategory = null;
 var __restLoading = false;
 
-function loadRestData(onDone) {
-  if (window.__KISSTR_REST_LOADED__) { if (onDone) onDone(); return; }
-  if (__restLoading) { if (onDone) window.__restCallbacks.push(onDone); return; }
-  __restLoading = true;
-  window.__restCallbacks = onDone ? [onDone] : [];
-  var s = document.createElement('script');
-  s.src = 'assets/data_rest.js';
-  s.onload = function () {
-    window.__KISSTR_REST_LOADED__ = true;
-    __restLoading = false;
-    var rest = window.KISSTR_DATA_REST || [];
-    linksData = [linksData[0]].concat(rest);
-    if (typeof updateCategoryTabs === 'function') updateCategoryTabs();
-    var cbs = window.__restCallbacks || [];
-    window.__restCallbacks = [];
-    cbs.forEach(function (cb) { try { cb(); } catch (e) { console.warn(e); } });
-    if (__pendingCategory) {
-      var cat = __pendingCategory;
-      __pendingCategory = null;
-      if (typeof renderLinks === 'function') {
-        var input = document.getElementById('searchInput');
-        renderLinks(input ? input.value : '', cat);
+var __partsLoading = {};
+
+function loadCategoryFile(name, onDone) {
+  var item = null;
+  for (var i = 0; i < linksData.length; i++) {
+    if (linksData[i].name === name) { item = linksData[i]; break; }
+  }
+  if (!item) { if (onDone) onDone(); return; }
+  if (!item.__pending) { if (onDone) onDone(); return; }
+  if (__partsLoading[name]) {
+    if (onDone) __partsLoading[name].then(function () { onDone(); });
+    return;
+  }
+  __partsLoading[name] = new Promise(function (resolve) {
+    var s = document.createElement('script');
+    s.src = item.__file;
+    s.onload = function () {
+      var part = (window.__KISSTR_PARTS__ || {})[name];
+      if (part) {
+        if (part.subcategories) item.subcategories = part.subcategories;
+        if (part.icon) item.icon = part.icon;
+        if (part.color) item.color = part.color;
+        if (part.easterEggUrl) item.easterEggUrl = part.easterEggUrl;
+        item.__pending = false;
       }
-    }
-  };
-  s.onerror = function () {
-    __restLoading = false;
-    console.warn('data_rest.js 加载失败');
-    var cbs = window.__restCallbacks || [];
-    window.__restCallbacks = [];
-    cbs.forEach(function (cb) { try { cb(); } catch (e) {} });
-  };
-  document.body.appendChild(s);
+      resolve();
+      if (onDone) onDone();
+    };
+    s.onerror = function () {
+      console.warn('分类数据加载失败：' + name);
+      resolve();
+      if (onDone) onDone();
+    };
+    document.body.appendChild(s);
+  });
 }
+
+function loadAllPending(onDone) {
+  if (window.__KISSTR_REST_LOADED__) { if (onDone) onDone(); return; }
+  var pend = linksData.filter(function (c) { return c.__pending; });
+  Promise.all(pend.map(function (c) {
+    return new Promise(function (r) { loadCategoryFile(c.name, r); });
+  })).then(function () {
+    window.__KISSTR_REST_LOADED__ = true;
+    if (onDone) onDone();
+  });
+}
+
+function loadRestData(onDone) { loadAllPending(onDone); }
 
 function updateCategoryTabs() {
   var tabsList = document.getElementById('tabsList');
@@ -6203,8 +6218,11 @@ function doRenderLinks(filterText, category) {
     const target = linksData.find(c => c.name === category);
     if (target && target.__pending) {
       main.innerHTML = '<div class="empty-message">正在加载「' + category + '」…</div>';
-      __pendingCategory = category;
-      loadRestData();
+      __pendingCategory = null;
+      loadCategoryFile(category, function () {
+        var input = document.getElementById('searchInput');
+        renderLinks(input ? input.value : '', category);
+      });
       return;
     }
   }
@@ -7025,8 +7043,15 @@ function updateStationListHighlight() {
 
 renderLinks('', currentCategory);
 
-// 首屏书籍先出来，稍后再在后台补全其余 64 个分类，避免首屏被 2MB 数据阻塞
-setTimeout(function () { loadRestData(); }, 1200);
+// 首屏只渲染书籍，随后预取当前分类的下一个分类，其余点击时再按需加载
+setTimeout(function () {
+  var idx = -1;
+  for (var i = 0; i < linksData.length; i++) {
+    if (linksData[i].name === currentCategory) { idx = i; break; }
+  }
+  var next = linksData[idx + 1];
+  if (next && next.__pending) loadCategoryFile(next.name);
+}, 1200);
 const searchInline = document.getElementById('searchInline');
 const searchInputEl = document.getElementById('searchInput');
 
